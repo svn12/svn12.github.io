@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>台股底背離掃描 2026-12-01</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0e1a;--bg2:#111827;--card:#1a2035;--bdr:#2a3555;--t1:#e8ecf4;--t2:#8892a8;--t3:#5a6580;--red:#ef4444;--grn:#22c55e;--gold:#f59e0b;--blue:#3b82f6;--purp:#a855f7}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--t1);min-height:100vh}
+.hero{background:linear-gradient(135deg,#0a0e1a,#1a1040,#0a0e1a);border-bottom:1px solid var(--bdr);padding:2.5rem 2rem 2rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:-50%;width:200%;height:200%;background:radial-gradient(circle at 30% 50%,rgba(139,92,246,.08),transparent 50%),radial-gradient(circle at 70% 80%,rgba(34,197,94,.06),transparent 50%);pointer-events:none}
+.hc{max-width:1400px;margin:0 auto;position:relative;z-index:1}
+h1{font-size:1.8rem;font-weight:700;background:linear-gradient(135deg,#e8ecf4,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:.4rem}
+.sub{color:var(--t2);font-size:.95rem}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;max-width:1400px;margin:-1.5rem auto 2rem;padding:0 2rem;position:relative;z-index:2}
+.sc{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.1rem 1.4rem;transition:transform .2s,box-shadow .2s}
+.sc:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(0,0,0,.3)}
+.sc .lb{font-size:.78rem;color:var(--t3);text-transform:uppercase;letter-spacing:.05em;margin-bottom:.2rem}
+.sc .vl{font-size:1.7rem;font-weight:700;font-family:'JetBrains Mono',monospace}
+.vl.gd{color:var(--gold)}.vl.gn{color:var(--grn)}.vl.bl{color:var(--blue)}.vl.pp{color:var(--purp)}
+.mc{max-width:1400px;margin:0 auto;padding:0 2rem 3rem}
+.tc{background:var(--card);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+.th{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.5rem;border-bottom:1px solid var(--bdr);flex-wrap:wrap;gap:.5rem}
+.th h2{font-size:1rem;font-weight:600}
+.fg{display:flex;gap:.4rem}
+.fb{padding:.35rem .7rem;border-radius:6px;border:1px solid var(--bdr);background:0;color:var(--t2);font-size:.8rem;cursor:pointer;transition:all .2s;font-family:inherit}
+.fb:hover,.fb.on{background:var(--bg2);color:var(--t1);border-color:var(--purp)}
+table{width:100%;border-collapse:collapse}
+thead th{background:var(--bg2);padding:.75rem 1rem;text-align:left;font-size:.76rem;font-weight:600;color:var(--t3);text-transform:uppercase;letter-spacing:.05em;border-bottom:1px solid var(--bdr);cursor:pointer;user-select:none;white-space:nowrap;transition:color .2s}
+thead th:hover{color:var(--t1)}
+.si{margin-left:.2rem;opacity:.3;font-size:.7rem}
+th.sd .si{opacity:1;color:var(--purp)}
+tbody tr{border-bottom:1px solid rgba(42,53,85,.5);transition:background .15s}
+tbody tr:hover{background:#1e2a45}
+td{padding:.65rem 1rem;font-size:.87rem}
+.n{font-family:'JetBrains Mono',monospace;text-align:right;font-size:.84rem}
+.pos{color:var(--red)}.neg{color:var(--grn)}
+.sl{color:var(--blue);text-decoration:none;font-family:'JetBrains Mono',monospace;font-weight:500;transition:color .2s}
+.sl:hover{color:var(--purp);text-decoration:underline}
+.badge{display:inline-block;padding:.22rem .55rem;border-radius:100px;font-size:.74rem;font-weight:600}
+.badge-dir{background:rgba(168,85,247,.18);color:var(--purp);border:1px solid rgba(168,85,247,.3)}
+.badge-top{background:rgba(239,68,68,.18);color:var(--red);border:1px solid rgba(239,68,68,.3)}
+.badge-dual{background:rgba(245,158,11,.18);color:var(--gold);border:1px solid rgba(245,158,11,.3)}
+.badge-macd{background:rgba(34,197,94,.14);color:var(--grn);border:1px solid rgba(34,197,94,.25)}
+.badge-kd{background:rgba(59,130,246,.14);color:var(--blue);border:1px solid rgba(59,130,246,.25)}
+.det{font-size:.76rem;color:var(--t2);line-height:1.5}
+.det-m{color:#6ee7b7}.det-k{color:#93c5fd}.det-top{color:#fca5a5}
+td a[title]{text-decoration:none;font-size:1.1rem;margin-right:.2rem;opacity:.7;transition:opacity .2s}
+td a[title]:hover{opacity:1}
+.empty{text-align:center;padding:4rem 2rem;color:var(--t3)}.ei{font-size:3rem;margin-bottom:1rem}
+.ft{max-width:1400px;margin:0 auto;padding:1rem 2rem;text-align:center;color:var(--t3);font-size:.76rem}
+@media(max-width:768px){.hero{padding:1.5rem 1rem 1rem}.sg{padding:0 1rem;grid-template-columns:repeat(2,1fr)}.mc{padding:0 1rem 2rem}.tc{overflow-x:auto}table{min-width:900px}}
+.btn-link{display:inline-block;padding:.2rem .6rem;margin-left:.6rem;border-radius:8px;font-size:.9rem;font-weight:600;background:rgba(168,85,247,.25);color:#c084fc;border:1px solid rgba(168,85,247,.4);text-decoration:none;vertical-align:middle;transition:all .2s}
+.btn-link:hover{background:rgba(168,85,247,.4);color:#fff;transform:translateY(-1px)}
+</style>
+</head>
+<body>
+<div class="hero"><div class="hc">
+<h1>📉📈 台股底背離 / 頭背離自動掃描報表 <a href="https://www.jktai123.com/stock/Q%E5%85%B1%E7%94%A82.html" target="_blank" class="btn-link">線圖 ↗</a></h1>
+<div class="sub">掃描日期：2026-12-01 ｜ MACD + KD 雙指標高低轉折偵測 ｜ 資料來源：Yahoo Finance</div>
+</div></div>
+
+<div class="sg">
+<div class="sc"><div class="lb">掃描股票數</div><div class="vl pp">1957</div></div>
+<div class="sc"><div class="lb">總背離訊號</div><div class="vl gd">40</div></div>
+<div class="sc"><div class="lb">📉 底背離 (抄底)</div><div class="vl gn">37</div></div>
+<div class="sc"><div class="lb">📈 頭背離 (避險/警訊)</div><div class="vl" style="color:var(--red)">3</div></div>
+<div class="sc"><div class="lb">🔥 雙指標共振</div><div class="vl gd">25</div></div>
+</div>
+
+<div class="mc"><div class="tc">
+<div class="th">
+<h2>背離股票清單</h2>
+<div class="fg">
+<button class="fb on" onclick="F('all')">全部</button>
+<button class="fb" onclick="F('底背離')">📉 底背離</button>
+<button class="fb" onclick="F('頭背離')">📈 頭背離</button>
+<button class="fb" onclick="F('雙指標')">🔥 雙指標</button>
+</div>
+</div>
+<table id="T"><thead><tr><th onclick="S(0)">代號 <span class="si">⇅</span></th><th onclick="S(1)">名稱 <span class="si">⇅</span></th><th onclick="S(2)">市場 <span class="si">⇅</span></th><th onclick="S(3)">收盤價 <span class="si">⇅</span></th><th onclick="S(4)">漲跌幅 <span class="si">⇅</span></th><th onclick="S(5)">日均量(張) <span class="si">⇅</span></th><th onclick="S(6)">背離類型 <span class="si">⇅</span></th><th>背離細節</th><th>查看</th></tr></thead><tbody><tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1110" target="_blank" class="sl">1110</a></td>
+<td>東泥</td><td>上市</td>
+<td class="n">13.80</td>
+<td class="n pos">+0.73%</td>
+<td class="n">283</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:13.45→12.85 柱:-0.09→-0.05</span><br><span class="det-k">📉底KD 價:13.45→12.85 K:20.72→31.31</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1110" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/1110" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1310" target="_blank" class="sl">1310</a></td>
+<td>台苯</td><td>上市</td>
+<td class="n">7.23</td>
+<td class="n pos">+3.14%</td>
+<td class="n">1,977</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:7.62→6.6 柱:-0.21→-0.12</span><br><span class="det-k">📉底KD 價:7.62→6.6 K:12.39→13.83</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1310" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/1310" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1558" target="_blank" class="sl">1558</a></td>
+<td>伸興</td><td>上市</td>
+<td class="n">99.40</td>
+<td class="n neg">-0.20%</td>
+<td class="n">237</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:102.0→98.8 柱:-1.47→-0.83</span><br><span class="det-k">📉底KD 價:102.0→98.8 K:14.48→27.67</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1558" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/1558" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1808" target="_blank" class="sl">1808</a></td>
+<td>潤隆</td><td>上市</td>
+<td class="n">41.85</td>
+<td class="n pos">+5.95%</td>
+<td class="n">1,099</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:36.51→32.5 柱:-0.73→-0.49</span><br><span class="det-k">📉底KD 價:36.51→32.5 K:8.7→41.85</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1808" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/1808" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2025" target="_blank" class="sl">2025</a></td>
+<td>千興</td><td>上市</td>
+<td class="n">9.39</td>
+<td class="n neg">-0.32%</td>
+<td class="n">550</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:10.3→9.14 柱:-0.28→-0.1</span><br><span class="det-k">📉底KD 價:10.3→9.14 K:9.13→9.92</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2025" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/2025" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2028" target="_blank" class="sl">2028</a></td>
+<td>威致</td><td>上市</td>
+<td class="n">13.05</td>
+<td class="n neg">-1.88%</td>
+<td class="n">126</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:14.3→12.75 柱:-0.2→-0.13</span><br><span class="det-k">📉底KD 價:14.3→12.75 K:17.75→27.83</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2028" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/2028" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2103" target="_blank" class="sl">2103</a></td>
+<td>台橡</td><td>上市</td>
+<td class="n">20.80</td>
+<td class="n pos">+4.00%</td>
+<td class="n">5,044</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:22.2→19.2 柱:-0.6→-0.26</span><br><span class="det-k">📉底KD 價:22.2→19.2 K:9.88→13.2</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2103" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/2103" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2230" target="_blank" class="sl">2230</a></td>
+<td>泰茂</td><td>上櫃</td>
+<td class="n">15.45</td>
+<td class="n pos">+0.32%</td>
+<td class="n">168</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:16.15→14.35 柱:-0.42→-0.25</span><br><span class="det-k">📉底KD 價:16.15→14.35 K:8.04→18.35</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2230" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/2230" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2354" target="_blank" class="sl">2354</a></td>
+<td>鴻準</td><td>上市</td>
+<td class="n">47.40</td>
+<td class="n pos">+0.53%</td>
+<td class="n">5,259</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:50.0→44.25 柱:-0.95→-0.55</span><br><span class="det-k">📉底KD 價:50.0→44.25 K:13.73→15.17</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2354" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/2354" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2357" target="_blank" class="sl">2357</a></td>
+<td>華碩</td><td>上市</td>
+<td class="n">807.00</td>
+<td class="n neg">-1.34%</td>
+<td class="n">3,775</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:790.0→742.0 柱:-13.23→-7.69</span><br><span class="det-k">📉底KD 價:790.0→742.0 K:22.21→22.51</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2357" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/2357" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2528" target="_blank" class="sl">2528</a></td>
+<td>皇普</td><td>上市</td>
+<td class="n">16.65</td>
+<td class="n neg">-1.48%</td>
+<td class="n">672</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:16.25→15.8 柱:-0.09→0.01</span><br><span class="det-k">📉底KD 價:16.25→15.8 K:17.73→40.31</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2528" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/2528" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2539" target="_blank" class="sl">2539</a></td>
+<td>櫻花建</td><td>上市</td>
+<td class="n">29.05</td>
+<td class="n neg">-1.02%</td>
+<td class="n">908</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:28.7→27.6 柱:-0.27→-0.17</span><br><span class="det-k">📉底KD 價:28.7→27.6 K:14.97→19.42</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2539" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/2539" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3034" target="_blank" class="sl">3034</a></td>
+<td>聯詠</td><td>上市</td>
+<td class="n">450.00</td>
+<td class="n neg">-1.42%</td>
+<td class="n">4,482</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:460.5→406.0 柱:-11.9→-5.08</span><br><span class="det-k">📉底KD 價:460.5→406.0 K:20.64→23.47</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3034" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/3034" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3308" target="_blank" class="sl">3308</a></td>
+<td>聯德</td><td>上市</td>
+<td class="n">17.05</td>
+<td class="n neg">-0.29%</td>
+<td class="n">103</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:17.1→16.3 柱:-0.26→-0.14</span><br><span class="det-k">📉底KD 價:17.1→16.3 K:16.81→21.4</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3308" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/3308" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3532" target="_blank" class="sl">3532</a></td>
+<td>台勝科</td><td>上市</td>
+<td class="n">215.00</td>
+<td class="n pos">+7.23%</td>
+<td class="n">2,745</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:253.5→166.5 柱:-16.74→-7.96</span><br><span class="det-k">📉底KD 價:253.5→166.5 K:6.11→7.22</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3532" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/3532" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=4915" target="_blank" class="sl">4915</a></td>
+<td>致伸</td><td>上市</td>
+<td class="n">45.35</td>
+<td class="n pos">+1.23%</td>
+<td class="n">3,458</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:49.85→41.4 柱:-0.91→-0.47</span><br><span class="det-k">📉底KD 價:49.85→41.4 K:15.84→16.56</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=4915" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/4915" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5464" target="_blank" class="sl">5464</a></td>
+<td>霖宏</td><td>上櫃</td>
+<td class="n">36.00</td>
+<td class="n pos">+7.30%</td>
+<td class="n">880</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:41.4→29.3 柱:-2.0→-0.45</span><br><span class="det-k">📉底KD 價:41.4→29.3 K:6.33→8.12</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5464" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/5464" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6505" target="_blank" class="sl">6505</a></td>
+<td>台塑化</td><td>上市</td>
+<td class="n">90.00</td>
+<td class="n neg">-0.11%</td>
+<td class="n">24,252</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:79.2→77.4 柱:-3.37→-1.22</span><br><span class="det-k">📉底KD 價:79.2→77.4 K:13.22→19.61</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6505" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/6505" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6585" target="_blank" class="sl">6585</a></td>
+<td>鼎基</td><td>上市</td>
+<td class="n">93.00</td>
+<td class="n pos">+2.99%</td>
+<td class="n">165</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:84.6→83.7 柱:-0.01→0.02</span><br><span class="det-k">📉底KD 價:84.6→83.7 K:37.64→41.81</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6585" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/6585" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6887" target="_blank" class="sl">6887</a></td>
+<td>寶綠特-KY</td><td>上市</td>
+<td class="n">23.70</td>
+<td class="n neg">-0.21%</td>
+<td class="n">141</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:24.0→22.3 柱:-0.9→-0.16</span><br><span class="det-k">📉底KD 價:24.0→22.3 K:10.51→14.1</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6887" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/6887" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6919" target="_blank" class="sl">6919</a></td>
+<td>康霈*</td><td>上市</td>
+<td class="n">66.40</td>
+<td class="n pos">+4.57%</td>
+<td class="n">8,396</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:59.9→54.8 柱:-0.83→-0.5</span><br><span class="det-k">📉底KD 價:59.9→54.8 K:9.44→21.66</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6919" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/6919" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8016" target="_blank" class="sl">8016</a></td>
+<td>矽創</td><td>上市</td>
+<td class="n">250.00</td>
+<td class="n pos">+1.42%</td>
+<td class="n">951</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:232.0→224.5 柱:-5.45→-1.17</span><br><span class="det-k">📉底KD 價:232.0→224.5 K:12.83→27.13</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8016" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/8016" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8038" target="_blank" class="sl">8038</a></td>
+<td>長園科</td><td>上櫃</td>
+<td class="n">22.20</td>
+<td class="n pos">+3.74%</td>
+<td class="n">155</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:25.75→20.0 柱:-0.62→-0.47</span><br><span class="det-k">📉底KD 價:25.75→20.0 K:12.33→13.2</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8038" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/8038" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8105" target="_blank" class="sl">8105</a></td>
+<td>凌巨</td><td>上市</td>
+<td class="n">11.45</td>
+<td class="n pos">+0.00%</td>
+<td class="n">1,675</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:11.8→11.0 柱:-0.16→-0.02</span><br><span class="det-k">📉底KD 價:11.8→11.0 K:11.25→25.97</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8105" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/8105" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底MACD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1308" target="_blank" class="sl">1308</a></td>
+<td>亞聚</td><td>上市</td>
+<td class="n">11.45</td>
+<td class="n pos">+1.78%</td>
+<td class="n">1,457</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-macd">底MACD</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:11.95→10.75 柱:-0.17→-0.17</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1308" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/1308" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底MACD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2014" target="_blank" class="sl">2014</a></td>
+<td>中鴻</td><td>上市</td>
+<td class="n">13.45</td>
+<td class="n pos">+1.13%</td>
+<td class="n">2,352</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-macd">底MACD</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:14.0→12.8 柱:-0.23→-0.15</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2014" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/2014" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底MACD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2104" target="_blank" class="sl">2104</a></td>
+<td>國際中橡</td><td>上市</td>
+<td class="n">9.01</td>
+<td class="n pos">+0.45%</td>
+<td class="n">3,720</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-macd">底MACD</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:9.56→8.7 柱:-0.19→-0.13</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2104" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/2104" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底MACD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3028" target="_blank" class="sl">3028</a></td>
+<td>增你強</td><td>上市</td>
+<td class="n">55.60</td>
+<td class="n pos">+1.28%</td>
+<td class="n">2,051</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-macd">底MACD</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:51.8→50.4 柱:-0.36→-0.06</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3028" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/3028" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底MACD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3702" target="_blank" class="sl">3702</a></td>
+<td>大聯大</td><td>上市</td>
+<td class="n">81.30</td>
+<td class="n pos">+1.25%</td>
+<td class="n">14,941</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-macd">底MACD</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:82.9→72.4 柱:-2.89→-1.0</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3702" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/3702" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底MACD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=4414" target="_blank" class="sl">4414</a></td>
+<td>如興</td><td>上市</td>
+<td class="n">6.63</td>
+<td class="n pos">+0.15%</td>
+<td class="n">286</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-macd">底MACD</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:6.95→6.35 柱:-0.09→-0.07</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=4414" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/4414" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底MACD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6498" target="_blank" class="sl">6498</a></td>
+<td>久禾光</td><td>上櫃</td>
+<td class="n">46.80</td>
+<td class="n pos">+1.85%</td>
+<td class="n">203</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-macd">底MACD</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:48.85→42.6 柱:-1.36→-0.47</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6498" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/6498" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底KD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1452" target="_blank" class="sl">1452</a></td>
+<td>宏益</td><td>上市</td>
+<td class="n">10.05</td>
+<td class="n pos">+0.50%</td>
+<td class="n">125</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-kd">底KD</span></td>
+<td class="det"><span class="det-k">📉底KD 價:10.15→9.78 K:27.63→30.0</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1452" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/1452" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底KD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1903" target="_blank" class="sl">1903</a></td>
+<td>士紙</td><td>上市</td>
+<td class="n">41.30</td>
+<td class="n neg">-1.31%</td>
+<td class="n">170</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-kd">底KD</span></td>
+<td class="det"><span class="det-k">📉底KD 價:44.3→39.95 K:9.99→14.18</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1903" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/1903" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底KD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=4426" target="_blank" class="sl">4426</a></td>
+<td>利勤</td><td>上市</td>
+<td class="n">7.51</td>
+<td class="n pos">+0.13%</td>
+<td class="n">306</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-kd">底KD</span></td>
+<td class="det"><span class="det-k">📉底KD 價:7.51→7.1 K:13.39→20.35</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=4426" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/4426" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底KD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=4552" target="_blank" class="sl">4552</a></td>
+<td>力達-KY</td><td>上市</td>
+<td class="n">11.55</td>
+<td class="n pos">+2.21%</td>
+<td class="n">111</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-kd">底KD</span></td>
+<td class="det"><span class="det-k">📉底KD 價:12.5→11.0 K:11.75→14.27</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=4552" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/4552" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底KD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5225" target="_blank" class="sl">5225</a></td>
+<td>東科-KY</td><td>上市</td>
+<td class="n">37.05</td>
+<td class="n pos">+0.54%</td>
+<td class="n">326</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-kd">底KD</span></td>
+<td class="det"><span class="det-k">📉底KD 價:52.6→35.1 K:7.09→12.31</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5225" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/5225" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底KD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8403" target="_blank" class="sl">8403</a></td>
+<td>盛弘</td><td>上櫃</td>
+<td class="n">17.60</td>
+<td class="n pos">+0.86%</td>
+<td class="n">101</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-kd">底KD</span></td>
+<td class="det"><span class="det-k">📉底KD 價:17.35→16.4 K:17.49→21.83</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8403" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/8403" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="頭背離" data-sig="頂雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6199" target="_blank" class="sl">6199</a></td>
+<td>天品</td><td>上櫃</td>
+<td class="n">174.50</td>
+<td class="n pos">+0.29%</td>
+<td class="n">10,374</td>
+<td><span class="badge badge-dir">頭背離</span> <span class="badge badge-top">頂雙指標</span></td>
+<td class="det"><span class="det-top">📈頭MACD 價:171.0→174.0 柱:0.04→-0.98</span><br><span class="det-top">📈頭KD 價:171.0→174.0 K:85.3→85.19</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6199" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/6199" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="頭背離" data-sig="頂KD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3551" target="_blank" class="sl">3551</a></td>
+<td>世禾</td><td>上櫃</td>
+<td class="n">169.50</td>
+<td class="n pos">+2.11%</td>
+<td class="n">371</td>
+<td><span class="badge badge-dir">頭背離</span> <span class="badge badge-top">頂KD</span></td>
+<td class="det"><span class="det-top">📈頭KD 價:177.0→178.5 K:66.41→63.63</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3551" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/3551" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="頭背離" data-sig="頂KD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8415" target="_blank" class="sl">8415</a></td>
+<td>大國鋼</td><td>上櫃</td>
+<td class="n">45.20</td>
+<td class="n pos">+4.99%</td>
+<td class="n">3,350</td>
+<td><span class="badge badge-dir">頭背離</span> <span class="badge badge-top">頂KD</span></td>
+<td class="det"><span class="det-top">📈頭KD 價:37.8→44.4 K:71.37→70.46</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8415" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/8415" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+</tbody></table>
+</div></div>
+
+<div class="ft">
+<p>⚠️ 本報表僅供技術分析參考，不構成投資建議。底背離/頭背離為技術面轉折訊號，需搭配基本面與量能判斷。</p>
+<p>Generated by 台股底背離/頭背離自動掃描工具 · 2026-12-01</p>
+</div>
+
+<script>
+let sd={};
+function S(c){const t=document.getElementById('T');if(!t)return;const b=t.querySelector('tbody'),rs=Array.from(b.querySelectorAll('tr')),hs=t.querySelectorAll('thead th');sd[c]=!sd[c];const a=sd[c];hs.forEach((h,i)=>h.classList.toggle('sd',i===c));rs.sort((x,y)=>{let av=x.cells[c].textContent.trim(),bv=y.cells[c].textContent.trim();const an=parseFloat(av.replace(/[,%]/g,'')),bn=parseFloat(bv.replace(/[,%]/g,''));if(!isNaN(an)&&!isNaN(bn))return a?an-bn:bn-an;return a?av.localeCompare(bv,'zh-TW'):bv.localeCompare(av,'zh-TW')});rs.forEach(r=>b.appendChild(r))}
+function F(t){const tbl=document.getElementById('T');if(!tbl)return;tbl.querySelectorAll('tbody tr').forEach(r=>{let show=false;if(t==='all')show=true;else if(t==='底背離')show=r.dataset.dir.includes('底背離');else if(t==='頭背離')show=r.dataset.dir.includes('頭背離');else if(t==='雙指標')show=r.dataset.sig.includes('雙指標');r.style.display=show?'':'none'});document.querySelectorAll('.fb').forEach(b=>b.classList.toggle('on',b.textContent.includes(t)))}
+</script>
+</body>
+</html>
