@@ -743,16 +743,16 @@
   } from 'https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js';
 
   const firebaseConfig = {
-    apiKey: "AIzaSyBQM_x6e8ihuPL7ToHMoFtFO-qWoupCg30",
-    authDomain: "jktai1st.firebaseapp.com",
-    projectId: "jktai1st",
-    storageBucket: "jktai1st.firebasestorage.app",
-    messagingSenderId: "984215151935",
-    appId: "1:984215151935:web:805366bf13ae19be471f8a"
+    apiKey: "AIzaSyDjOXHZeuUYiBRHaQfuKFWhVm9_EobXrgs",
+    authDomain: "jktai-teacher2.firebaseapp.com",
+    projectId: "jktai-teacher2",
+    storageBucket: "jktai-teacher2.firebasestorage.app",
+    messagingSenderId: "788202475323",
+    appId: "1:788202475323:web:1e9497d5e4dc944c4c311e"
   };
 
   const app = initializeApp(firebaseConfig);
-  const fdb = getFirestore(app, 'wordcloud-db');
+  const fdb = getFirestore(app);
   const wordsRef = collection(fdb, 'html_vs_md_reasons');
 
   const COLORS = ['#4fc3f7','#e8643a','#ffb74d','#81c784','#ce93d8','#80deea','#f48fb1'];
