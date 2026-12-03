@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>台股底背離掃描 2026-12-03</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0e1a;--bg2:#111827;--card:#1a2035;--bdr:#2a3555;--t1:#e8ecf4;--t2:#8892a8;--t3:#5a6580;--red:#ef4444;--grn:#22c55e;--gold:#f59e0b;--blue:#3b82f6;--purp:#a855f7}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--t1);min-height:100vh}
+.hero{background:linear-gradient(135deg,#0a0e1a,#1a1040,#0a0e1a);border-bottom:1px solid var(--bdr);padding:2.5rem 2rem 2rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:-50%;width:200%;height:200%;background:radial-gradient(circle at 30% 50%,rgba(139,92,246,.08),transparent 50%),radial-gradient(circle at 70% 80%,rgba(34,197,94,.06),transparent 50%);pointer-events:none}
+.hc{max-width:1400px;margin:0 auto;position:relative;z-index:1}
+h1{font-size:1.8rem;font-weight:700;background:linear-gradient(135deg,#e8ecf4,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:.4rem}
+.sub{color:var(--t2);font-size:.95rem}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;max-width:1400px;margin:-1.5rem auto 2rem;padding:0 2rem;position:relative;z-index:2}
+.sc{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.1rem 1.4rem;transition:transform .2s,box-shadow .2s}
+.sc:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(0,0,0,.3)}
+.sc .lb{font-size:.78rem;color:var(--t3);text-transform:uppercase;letter-spacing:.05em;margin-bottom:.2rem}
+.sc .vl{font-size:1.7rem;font-weight:700;font-family:'JetBrains Mono',monospace}
+.vl.gd{color:var(--gold)}.vl.gn{color:var(--grn)}.vl.bl{color:var(--blue)}.vl.pp{color:var(--purp)}
+.mc{max-width:1400px;margin:0 auto;padding:0 2rem 3rem}
+.tc{background:var(--card);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+.th{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.5rem;border-bottom:1px solid var(--bdr);flex-wrap:wrap;gap:.5rem}
+.th h2{font-size:1rem;font-weight:600}
+.fg{display:flex;gap:.4rem}
+.fb{padding:.35rem .7rem;border-radius:6px;border:1px solid var(--bdr);background:0;color:var(--t2);font-size:.8rem;cursor:pointer;transition:all .2s;font-family:inherit}
+.fb:hover,.fb.on{background:var(--bg2);color:var(--t1);border-color:var(--purp)}
+table{width:100%;border-collapse:collapse}
+thead th{background:var(--bg2);padding:.75rem 1rem;text-align:left;font-size:.76rem;font-weight:600;color:var(--t3);text-transform:uppercase;letter-spacing:.05em;border-bottom:1px solid var(--bdr);cursor:pointer;user-select:none;white-space:nowrap;transition:color .2s}
+thead th:hover{color:var(--t1)}
+.si{margin-left:.2rem;opacity:.3;font-size:.7rem}
+th.sd .si{opacity:1;color:var(--purp)}
+tbody tr{border-bottom:1px solid rgba(42,53,85,.5);transition:background .15s}
+tbody tr:hover{background:#1e2a45}
+td{padding:.65rem 1rem;font-size:.87rem}
+.n{font-family:'JetBrains Mono',monospace;text-align:right;font-size:.84rem}
+.pos{color:var(--red)}.neg{color:var(--grn)}
+.sl{color:var(--blue);text-decoration:none;font-family:'JetBrains Mono',monospace;font-weight:500;transition:color .2s}
+.sl:hover{color:var(--purp);text-decoration:underline}
+.badge{display:inline-block;padding:.22rem .55rem;border-radius:100px;font-size:.74rem;font-weight:600}
+.badge-dir{background:rgba(168,85,247,.18);color:var(--purp);border:1px solid rgba(168,85,247,.3)}
+.badge-top{background:rgba(239,68,68,.18);color:var(--red);border:1px solid rgba(239,68,68,.3)}
+.badge-dual{background:rgba(245,158,11,.18);color:var(--gold);border:1px solid rgba(245,158,11,.3)}
+.badge-macd{background:rgba(34,197,94,.14);color:var(--grn);border:1px solid rgba(34,197,94,.25)}
+.badge-kd{background:rgba(59,130,246,.14);color:var(--blue);border:1px solid rgba(59,130,246,.25)}
+.det{font-size:.76rem;color:var(--t2);line-height:1.5}
+.det-m{color:#6ee7b7}.det-k{color:#93c5fd}.det-top{color:#fca5a5}
+td a[title]{text-decoration:none;font-size:1.1rem;margin-right:.2rem;opacity:.7;transition:opacity .2s}
+td a[title]:hover{opacity:1}
+.empty{text-align:center;padding:4rem 2rem;color:var(--t3)}.ei{font-size:3rem;margin-bottom:1rem}
+.ft{max-width:1400px;margin:0 auto;padding:1rem 2rem;text-align:center;color:var(--t3);font-size:.76rem}
+@media(max-width:768px){.hero{padding:1.5rem 1rem 1rem}.sg{padding:0 1rem;grid-template-columns:repeat(2,1fr)}.mc{padding:0 1rem 2rem}.tc{overflow-x:auto}table{min-width:900px}}
+.btn-link{display:inline-block;padding:.2rem .6rem;margin-left:.6rem;border-radius:8px;font-size:.9rem;font-weight:600;background:rgba(168,85,247,.25);color:#c084fc;border:1px solid rgba(168,85,247,.4);text-decoration:none;vertical-align:middle;transition:all .2s}
+.btn-link:hover{background:rgba(168,85,247,.4);color:#fff;transform:translateY(-1px)}
+</style>
+</head>
+<body>
+<div class="hero"><div class="hc">
+<h1>📉📈 台股底背離 / 頭背離自動掃描報表 <a href="https://www.jktai123.com/stock/Q%E5%85%B1%E7%94%A82.html" target="_blank" class="btn-link">線圖 ↗</a></h1>
+<div class="sub">掃描日期：2026-12-03 ｜ MACD + KD 雙指標高低轉折偵測 ｜ 資料來源：Yahoo Finance</div>
+</div></div>
+
+<div class="sg">
+<div class="sc"><div class="lb">掃描股票數</div><div class="vl pp">1957</div></div>
+<div class="sc"><div class="lb">總背離訊號</div><div class="vl gd">8</div></div>
+<div class="sc"><div class="lb">📉 底背離 (抄底)</div><div class="vl gn">5</div></div>
+<div class="sc"><div class="lb">📈 頭背離 (避險/警訊)</div><div class="vl" style="color:var(--red)">3</div></div>
+<div class="sc"><div class="lb">🔥 雙指標共振</div><div class="vl gd">3</div></div>
+</div>
+
+<div class="mc"><div class="tc">
+<div class="th">
+<h2>背離股票清單</h2>
+<div class="fg">
+<button class="fb on" onclick="F('all')">全部</button>
+<button class="fb" onclick="F('底背離')">📉 底背離</button>
+<button class="fb" onclick="F('頭背離')">📈 頭背離</button>
+<button class="fb" onclick="F('雙指標')">🔥 雙指標</button>
+</div>
+</div>
+<table id="T"><thead><tr><th onclick="S(0)">代號 <span class="si">⇅</span></th><th onclick="S(1)">名稱 <span class="si">⇅</span></th><th onclick="S(2)">市場 <span class="si">⇅</span></th><th onclick="S(3)">收盤價 <span class="si">⇅</span></th><th onclick="S(4)">漲跌幅 <span class="si">⇅</span></th><th onclick="S(5)">日均量(張) <span class="si">⇅</span></th><th onclick="S(6)">背離類型 <span class="si">⇅</span></th><th>背離細節</th><th>查看</th></tr></thead><tbody><tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6919" target="_blank" class="sl">6919</a></td>
+<td>康霈*</td><td>上市</td>
+<td class="n">69.00</td>
+<td class="n pos">+6.81%</td>
+<td class="n">8,307</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:59.9→54.8 柱:-0.83→-0.5</span><br><span class="det-k">📉底KD 價:59.9→54.8 K:9.44→21.66</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6919" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/6919" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8038" target="_blank" class="sl">8038</a></td>
+<td>長園科</td><td>上櫃</td>
+<td class="n">22.25</td>
+<td class="n pos">+2.53%</td>
+<td class="n">154</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-dual">底雙指標</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:25.75→20.0 柱:-0.62→-0.47</span><br><span class="det-k">📉底KD 價:25.75→20.0 K:12.33→13.2</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8038" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/8038" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底MACD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3354" target="_blank" class="sl">3354</a></td>
+<td>律勝</td><td>上櫃</td>
+<td class="n">31.05</td>
+<td class="n pos">+0.65%</td>
+<td class="n">1,447</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-macd">底MACD</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:35.55→25.15 柱:-1.92→-1.65</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3354" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/3354" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底MACD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=7856" target="_blank" class="sl">7856</a></td>
+<td>漢測</td><td>上櫃</td>
+<td class="n">1980.00</td>
+<td class="n pos">+5.32%</td>
+<td class="n">485</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-macd">底MACD</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:3155.0→1490.0 柱:-31.95→-26.74</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=7856" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/7856" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="底背離" data-sig="底MACD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=9906" target="_blank" class="sl">9906</a></td>
+<td>欣巴巴</td><td>上市</td>
+<td class="n">29.95</td>
+<td class="n neg">-1.32%</td>
+<td class="n">102</td>
+<td><span class="badge badge-dir">底背離</span> <span class="badge badge-macd">底MACD</span></td>
+<td class="det"><span class="det-m">📉底MACD 價:31.1→28.7 柱:-0.44→-0.41</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=9906" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/9906" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="頭背離" data-sig="頂雙指標">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2618" target="_blank" class="sl">2618</a></td>
+<td>長榮航</td><td>上市</td>
+<td class="n">46.75</td>
+<td class="n neg">-0.21%</td>
+<td class="n">41,832</td>
+<td><span class="badge badge-dir">頭背離</span> <span class="badge badge-top">頂雙指標</span></td>
+<td class="det"><span class="det-top">📈頭MACD 價:48.95→49.95 柱:0.45→0.06</span><br><span class="det-top">📈頭KD 價:48.95→49.95 K:82.86→65.22</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2618" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/2618" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="頭背離" data-sig="頂MACD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2501" target="_blank" class="sl">2501</a></td>
+<td>國建</td><td>上市</td>
+<td class="n">21.55</td>
+<td class="n pos">+1.41%</td>
+<td class="n">2,245</td>
+<td><span class="badge badge-dir">頭背離</span> <span class="badge badge-top">頂MACD</span></td>
+<td class="det"><span class="det-top">📈頭MACD 價:21.7→21.8 柱:0.14→0.09</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2501" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/2501" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+<tr data-dir="頭背離" data-sig="頂KD">
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6596" target="_blank" class="sl">6596</a></td>
+<td>寬宏藝術</td><td>上櫃</td>
+<td class="n">99.50</td>
+<td class="n pos">+1.32%</td>
+<td class="n">226</td>
+<td><span class="badge badge-dir">頭背離</span> <span class="badge badge-top">頂KD</span></td>
+<td class="det"><span class="det-top">📈頭KD 價:96.0→105.0 K:71.58→70.39</span></td>
+<td><a href="https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6596" target="_blank" title="Goodinfo">📊</a> <a href="https://tw.stock.yahoo.com/quote/6596" target="_blank" title="Yahoo">📈</a></td>
+</tr>
+</tbody></table>
+</div></div>
+
+<div class="ft">
+<p>⚠️ 本報表僅供技術分析參考，不構成投資建議。底背離/頭背離為技術面轉折訊號，需搭配基本面與量能判斷。</p>
+<p>Generated by 台股底背離/頭背離自動掃描工具 · 2026-12-03</p>
+</div>
+
+<script>
+let sd={};
+function S(c){const t=document.getElementById('T');if(!t)return;const b=t.querySelector('tbody'),rs=Array.from(b.querySelectorAll('tr')),hs=t.querySelectorAll('thead th');sd[c]=!sd[c];const a=sd[c];hs.forEach((h,i)=>h.classList.toggle('sd',i===c));rs.sort((x,y)=>{let av=x.cells[c].textContent.trim(),bv=y.cells[c].textContent.trim();const an=parseFloat(av.replace(/[,%]/g,'')),bn=parseFloat(bv.replace(/[,%]/g,''));if(!isNaN(an)&&!isNaN(bn))return a?an-bn:bn-an;return a?av.localeCompare(bv,'zh-TW'):bv.localeCompare(av,'zh-TW')});rs.forEach(r=>b.appendChild(r))}
+function F(t){const tbl=document.getElementById('T');if(!tbl)return;tbl.querySelectorAll('tbody tr').forEach(r=>{let show=false;if(t==='all')show=true;else if(t==='底背離')show=r.dataset.dir.includes('底背離');else if(t==='頭背離')show=r.dataset.dir.includes('頭背離');else if(t==='雙指標')show=r.dataset.sig.includes('雙指標');r.style.display=show?'':'none'});document.querySelectorAll('.fb').forEach(b=>b.classList.toggle('on',b.textContent.includes(t)))}
+</script>
+</body>
+</html>
