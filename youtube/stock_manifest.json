@@ -1,0 +1,31 @@
+{
+  "id": "/youtube/stock-link-p",
+  "name": "JK 股票入口",
+  "short_name": "股票",
+  "description": "股票數據查詢與財經工具入口",
+  "start_url": "/youtube/%E8%82%A1%E7%A5%A8_link_P.html",
+  "scope": "/youtube/",
+  "display": "standalone",
+  "background_color": "#ebebbe",
+  "theme_color": "#1a365d",
+  "icons": [
+    {
+      "src": "./stock_icon_192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./stock_icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./stock_icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
