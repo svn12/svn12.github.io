@@ -1,6 +1,19 @@
 {
-  "fetched_time": "2026-12-31 03:48:53",
+  "fetched_time": "2026-12-31 15:00:02",
   "rentals": [
+    {
+      "district": "大安區",
+      "title": "獨立衛浴+近通化夜市+世貿/101",
+      "kind": "分租套房",
+      "price": "10,000 元",
+      "price_contain": "管理費/水費/網路等",
+      "size_floor": "5坪 12F/12F",
+      "address": "大安區-基隆路二段",
+      "refresh_time": "7小時內更新",
+      "yesterday_views": "昨日 20 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2020/07/16/159489410929421608.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22501060"
+    },
     {
       "district": "大安區",
       "title": "捷運信義安和101通化街1樓全新時尚套房",
@@ -9,7 +22,7 @@
       "price_contain": "水費/網路/第四臺等",
       "size_floor": "4.2坪 1F/5F",
       "address": "大安區-通化街98巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 59 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2020/10/31/160410754191508284.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22576379"
@@ -22,7 +35,7 @@
       "price_contain": "水費",
       "size_floor": "4坪 4F/4F",
       "address": "大安區-永康街",
-      "refresh_time": "3小時內更新",
+      "refresh_time": "2小時內更新",
       "yesterday_views": "昨日 55 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/21/179785961026636906.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22554901"
@@ -35,7 +48,7 @@
       "price_contain": "水費/電費",
       "size_floor": "10坪 6F/6F",
       "address": "大安區-泰順街40巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 32 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2025/12/17/176594207541133404.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22471656"
@@ -48,7 +61,7 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "7坪 6F/6F",
       "address": "大安區-臥龍街272巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 71 人瀏覽",
       "cover_img": "https://img.youtube.com/vi/h_Wd3u1-75c/hqdefault.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22580035"
@@ -61,9 +74,9 @@
       "price_contain": "管理費/水費/網路",
       "size_floor": "5坪 1F/4F",
       "address": "大安區-羅斯福路三段17巷1弄",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "60分鐘內更新",
       "yesterday_views": "昨日 77 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2025/08/31/175661857139200201.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2025/08/31/175661857139200201.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22591888"
     },
     {
@@ -74,9 +87,9 @@
       "price_contain": "無",
       "size_floor": "6坪 B1/7F",
       "address": "大安區-忠孝東路四段101巷",
-      "refresh_time": "18小時內更新",
+      "refresh_time": "5小時內更新",
       "yesterday_views": "昨日 21 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/25/179816531440893405.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/25/179816531440893405.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22572584"
     },
     {
@@ -87,7 +100,7 @@
       "price_contain": "無",
       "size_floor": "7坪 5F/5F",
       "address": "大安區-泰順街2巷",
-      "refresh_time": "6小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 72 人瀏覽",
       "cover_img": "https://img2.591.com.tw/video/cover/2026-12-24/3370013.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22570507"
@@ -100,10 +113,23 @@
       "price_contain": "網路/第四臺/清潔費",
       "size_floor": "6坪 5F/5F",
       "address": "大安區-和平東路三段228巷",
-      "refresh_time": "14小時內更新",
+      "refresh_time": "60分鐘內更新",
       "yesterday_views": "昨日 33 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2014/07/30/140667932075333307.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2014/07/30/140667932075333307.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22534431"
+    },
+    {
+      "district": "大安區",
+      "title": "✨東門站/永康商圈✨3樓採光大空間獨立衛浴✨共用曬衣區",
+      "kind": "獨立套房",
+      "price": "11,999 元",
+      "price_contain": "水費",
+      "size_floor": "8坪 3F/3F",
+      "address": "大安區-永康街",
+      "refresh_time": "2小時內更新",
+      "yesterday_views": "昨日 42 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2025/10/02/175940903054242705.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22446393"
     },
     {
       "district": "大安區",
@@ -113,9 +139,9 @@
       "price_contain": "瓦斯費",
       "size_floor": "6坪 1F/1F",
       "address": "大安區-和平東路三段530巷29號",
-      "refresh_time": "6小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 44 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/video/cover/2026-11-20/3327961.png!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/video/cover/2026-11-20/3327961.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22569735"
     },
     {
@@ -126,23 +152,23 @@
       "price_contain": "無",
       "size_floor": "10坪 2F/3F",
       "address": "大安區-延吉街241巷1弄",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 179 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/20/179773768550092501.jpeg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/20/179773768550092501.jpeg!510x400.jpg",
       "url": "https://rent.591.com.tw/22546195"
     },
     {
       "district": "大安區",
-      "title": "單人套房/可申請租金補貼/限女性/不能養寵物",
+      "title": "影片看屋💖忠孝復興💖正東區．女生乾淨舒適套房",
       "kind": "分租套房",
       "price": "12,000 元",
-      "price_contain": "水費",
-      "size_floor": "2.8坪 2F/4F",
-      "address": "大安區-和平東路三段308巷15弄",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 17 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/09/28/179056631022484101.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22488818"
+      "price_contain": "管理費/水費/網路等",
+      "size_floor": "5坪 2F/4F",
+      "address": "大安區-大安路一段31巷",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "暫無資料",
+      "cover_img": "https://img2.591.com.tw/house/2021/07/20/162675542260200201.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/21647219"
     },
     {
       "district": "大安區",
@@ -152,23 +178,10 @@
       "price_contain": "水費/網路/瓦斯費",
       "size_floor": "6坪 頂樓加蓋/4F",
       "address": "大安區-泰順街38巷",
-      "refresh_time": "18小時內更新",
+      "refresh_time": "6小時內更新",
       "yesterday_views": "昨日 13 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/03/01/177234546538934400.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/03/01/177234546538934400.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22450523"
-    },
-    {
-      "district": "大安區",
-      "title": "大安森林公園/變頻冷氣/可開伙/女性專屬/垃圾代收",
-      "kind": "獨立套房",
-      "price": "12,499 元",
-      "price_contain": "管理費/水費/網路",
-      "size_floor": "5坪 頂樓加蓋/5F",
-      "address": "大安區-和平東路一段183巷11弄",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 45 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/28/179844648784643903.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22587285"
     },
     {
       "district": "大安區",
@@ -178,23 +191,10 @@
       "price_contain": "管理費/水費/網路",
       "size_floor": "8坪 2F/4F",
       "address": "大安區-敦化南路一段160巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 142 人瀏覽",
       "cover_img": "https://img2.591.com.tw/video/cover/2026-12-29/3374327.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22591439"
-    },
-    {
-      "district": "大安區",
-      "title": "全套設備分租套房科技大樓站3分鐘",
-      "kind": "分租套房",
-      "price": "12,500 元",
-      "price_contain": "水費/電費/網路等",
-      "size_floor": "6坪 頂樓加蓋/4F",
-      "address": "大安區-復興南路二段152號",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 17 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/14/179723668862895701.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22515098"
     },
     {
       "district": "大安區",
@@ -204,7 +204,7 @@
       "price_contain": "無",
       "size_floor": "5坪 7F/16F",
       "address": "大安區-復興南路一段",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 111 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/11/07/179404952752675109.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22592000"
@@ -217,23 +217,10 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "7坪 5F/5F",
       "address": "大安區-復興南路二段",
-      "refresh_time": "54分鐘內更新",
+      "refresh_time": "5小時內更新",
       "yesterday_views": "昨日 49 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/11/20/179514361952290205.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22551980"
-    },
-    {
-      "district": "大安區",
-      "title": "⭐免仲介服務費⭐古亭捷運站1分鐘⭐可貓⭐",
-      "kind": "獨立套房",
-      "price": "13,000 元",
-      "price_contain": "無",
-      "size_floor": "6坪 4F/5F",
-      "address": "大安區-杭州南路二段",
-      "refresh_time": "9分鐘內更新",
-      "yesterday_views": "昨日 60 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/10/19/179239275904651302.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22499862"
     },
     {
       "district": "大安區",
@@ -244,9 +231,9 @@
       "size_floor": "6坪 4F/4F",
       "address": "大安區-永康街",
       "refresh_time": "3小時內更新",
-      "yesterday_views": "昨日 37 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2022/09/26/166417317076008309.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22547585"
+      "yesterday_views": "昨日 23 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2022/09/26/166417317076008309.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22477651"
     },
     {
       "district": "大安區",
@@ -256,23 +243,23 @@
       "price_contain": "網路/第四臺",
       "size_floor": "12坪 5F/5F",
       "address": "大安區-復興南路二段125巷20弄",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 355 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/12/30/179859769324433509.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22596862"
     },
     {
       "district": "大安區",
-      "title": "東門捷運舒適採光公寓套房/有陽台",
+      "title": "⭐免仲介服務費⭐古亭捷運站1分鐘⭐可貓⭐",
       "kind": "獨立套房",
       "price": "13,000 元",
-      "price_contain": "網路/第四臺",
-      "size_floor": "6坪 4F/4F",
-      "address": "大安區-永康街",
+      "price_contain": "無",
+      "size_floor": "6坪 4F/5F",
+      "address": "大安區-杭州南路二段",
       "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 23 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2022/09/26/166417317076008309.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22477651"
+      "yesterday_views": "昨日 60 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/10/19/179239275904651302.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22499862"
     },
     {
       "district": "大安區",
@@ -282,9 +269,9 @@
       "price_contain": "網路/第四臺",
       "size_floor": "8坪 頂樓加蓋/4F",
       "address": "大安區-雲和街",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 15 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/07/20/178452498816043801.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/07/20/178452498816043801.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22454201"
     },
     {
@@ -295,7 +282,7 @@
       "price_contain": "無",
       "size_floor": "6坪 4F/4F",
       "address": "大安區-通化街171巷30弄",
-      "refresh_time": "10小時內更新",
+      "refresh_time": "2小時內更新",
       "yesterday_views": "昨日 31 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/30/179862640378896900.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22590005"
@@ -308,9 +295,9 @@
       "price_contain": "無",
       "size_floor": "5坪 4F/4F",
       "address": "大安區-通化街171巷30弄",
-      "refresh_time": "6小時內更新",
+      "refresh_time": "45分鐘內更新",
       "yesterday_views": "昨日 33 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/11/23/179543941205564505.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/11/23/179543941205564505.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22581297"
     },
     {
@@ -321,23 +308,10 @@
       "price_contain": "無",
       "size_floor": "5坪 4F/4F",
       "address": "大安區-通化街171巷30弄",
-      "refresh_time": "7小時內更新",
+      "refresh_time": "4小時內更新",
       "yesterday_views": "昨日 62 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/10/17/179219931503349602.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/10/17/179219931503349602.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22424819"
-    },
-    {
-      "district": "大安區",
-      "title": "EngOK大安羅斯福路二段古亭站可短租分租套房",
-      "kind": "分租套房",
-      "price": "13,500 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "5坪 2F/4F",
-      "address": "大安區-羅斯福路二段117巷",
-      "refresh_time": "6小時內更新",
-      "yesterday_views": "昨日 30 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/21/179784050506021004.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22552831"
     },
     {
       "district": "大安區",
@@ -347,23 +321,23 @@
       "price_contain": "無",
       "size_floor": "8坪 頂樓加蓋/4F",
       "address": "大安區-通化街171巷30弄",
-      "refresh_time": "14小時內更新",
+      "refresh_time": "2小時內更新",
       "yesterday_views": "昨日 16 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/11/29/179588920649175501.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22590004"
     },
     {
       "district": "大安區",
-      "title": "師大泰順街二樓優質套房~免爬高",
+      "title": "EngOK大安羅斯福路二段古亭站可短租分租套房",
       "kind": "分租套房",
       "price": "13,500 元",
-      "price_contain": "水費/網路",
-      "size_floor": "4坪 2F/4F",
-      "address": "大安區-泰順街44巷",
-      "refresh_time": "2天前更新",
-      "yesterday_views": "昨日 5 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2022/11/14/166842148663643304.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22532648"
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "5坪 2F/4F",
+      "address": "大安區-羅斯福路二段117巷",
+      "refresh_time": "17小時內更新",
+      "yesterday_views": "昨日 30 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/21/179784050506021004.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22552831"
     },
     {
       "district": "大安區",
@@ -373,23 +347,10 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "5坪 5F/5F",
       "address": "大安區-基隆路二段",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 47 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2011/03/02/129907630975542106.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22584551"
-    },
-    {
-      "district": "大安區",
-      "title": "捷運信義線信義安和站一分鐘步行，到站即到家",
-      "kind": "分租套房",
-      "price": "14,000 元",
-      "price_contain": "無",
-      "size_floor": "4.9坪 5F/5F",
-      "address": "大安區-安和路一段141巷13號",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 7 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/29/179854978429642904.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22595326"
     },
     {
       "district": "大安區",
@@ -399,7 +360,7 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "7坪 頂樓加蓋/4F",
       "address": "大安區-仁愛路三段123巷13弄",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 45 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2017/03/24/149032691447822705.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22458111"
@@ -412,7 +373,7 @@
       "price_contain": "無",
       "size_floor": "6坪 1F/7F",
       "address": "大安區-忠孝東路四段101巷",
-      "refresh_time": "18小時內更新",
+      "refresh_time": "5小時內更新",
       "yesterday_views": "昨日 15 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/12/179703976423572705.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22502850"
@@ -425,9 +386,9 @@
       "price_contain": "網路",
       "size_floor": "6坪 4F/4F",
       "address": "大安區-金華街",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 58 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2024/10/11/172865195872635407.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2024/10/11/172865195872635407.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22594530"
     },
     {
@@ -438,7 +399,7 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "5坪 1F/1F",
       "address": "大安區-臨江街",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 21 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/12/09/179678571500157901.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22485383"
@@ -451,23 +412,10 @@
       "price_contain": "水費/瓦斯費",
       "size_floor": "8坪 3F/3F",
       "address": "大安區-通化街39巷49弄",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 41 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/12/179703918854401706.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22502815"
-    },
-    {
-      "district": "大安區",
-      "title": "重新裝修，全新家具、舒適大空間，生活機能極佳",
-      "kind": "分租套房",
-      "price": "15,000 元",
-      "price_contain": "水費/網路/第四臺等",
-      "size_floor": "8坪 6F/6F",
-      "address": "大安區-安居街",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 23 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/04/179637591872099400.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22459249"
     },
     {
       "district": "大安區",
@@ -477,10 +425,23 @@
       "price_contain": "水費/第四臺",
       "size_floor": "5.3坪 2F/4F",
       "address": "大安區-和平東路三段308巷15弄3號",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 16 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/09/28/179056637846151701.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22488765"
+    },
+    {
+      "district": "大安區",
+      "title": "鉑斯🔆六張犁捷運站🔆樂業街美套房👍可寵🔆可租補",
+      "kind": "分租套房",
+      "price": "15,000 元",
+      "price_contain": "無",
+      "size_floor": "5坪 2F/4F",
+      "address": "大安區-樂業街159巷",
+      "refresh_time": "38分鐘內更新",
+      "yesterday_views": "暫無資料",
+      "cover_img": "https://img1.591.com.tw/house/2026/10/07/179135289888131508.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22604309"
     },
     {
       "district": "大安區",
@@ -490,36 +451,10 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "4坪 2F/6F",
       "address": "大安區-臨江街",
-      "refresh_time": "18小時內更新",
+      "refresh_time": "昨日更新",
       "yesterday_views": "昨日 7 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/05/05/177797377274431108.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22544710"
-    },
-    {
-      "district": "大安區",
-      "title": "師大靜巷二樓亮麗套房~有大面窗",
-      "kind": "分租套房",
-      "price": "15,000 元",
-      "price_contain": "水費/網路",
-      "size_floor": "4坪 2F/4F",
-      "address": "大安區-泰順街44巷",
-      "refresh_time": "2天前更新",
-      "yesterday_views": "昨日 9 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2022/12/05/167024200192350403.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22552441"
-    },
-    {
-      "district": "大安區",
-      "title": "信義安和｜機能溫馨套房｜近通話夜市｜佛系租金｜通化街｜獨洗",
-      "kind": "分租套房",
-      "price": "15,000 元",
-      "price_contain": "無",
-      "size_floor": "5坪 1F/1F",
-      "address": "大安區-臨江街",
-      "refresh_time": "2天前更新",
-      "yesterday_views": "昨日 12 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/28/179846382926322707.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22589171"
     },
     {
       "district": "大安區",
@@ -529,7 +464,7 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "6坪 4F/4F",
       "address": "大安區-泰順街54巷",
-      "refresh_time": "6小時內更新",
+      "refresh_time": "2小時內更新",
       "yesterday_views": "昨日 51 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2019/11/01/157260202148575307.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22461708"
@@ -542,9 +477,9 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "3.5坪 3F/7F",
       "address": "大安區-敦化南路一段187巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 13 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/10/179689119837618806.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/10/179689119840549806.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22471892"
     },
     {
@@ -555,23 +490,10 @@
       "price_contain": "網路",
       "size_floor": "6坪 4F/4F",
       "address": "大安區-師大路",
-      "refresh_time": "18小時內更新",
+      "refresh_time": "昨日更新",
       "yesterday_views": "昨日 42 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/08/26/178773226168039809.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/08/26/178773226168039809.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22469700"
-    },
-    {
-      "district": "大安區",
-      "title": "大安森林公園/租屋補助/免爬梯/幽靜套房/",
-      "kind": "獨立套房",
-      "price": "15,999 元",
-      "price_contain": "管理費/水費/網路",
-      "size_floor": "5坪 1F/7F",
-      "address": "大安區-瑞安街208巷",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 48 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/28/179844581422653103.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22587163"
     },
     {
       "district": "大安區",
@@ -581,7 +503,7 @@
       "price_contain": "網路",
       "size_floor": "7坪 4F/4F",
       "address": "大安區-師大路135巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 22 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/08/26/178771565351179006.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22561480"
@@ -594,9 +516,9 @@
       "price_contain": "網路",
       "size_floor": "6坪 4F/4F",
       "address": "大安區-師大路135巷",
-      "refresh_time": "6小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 20 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2024/12/14/173414585721067303.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2024/12/14/173414585721067303.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22556905"
     },
     {
@@ -607,49 +529,10 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "5坪 5F/5F",
       "address": "大安區-永康街17巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "5小時內更新",
       "yesterday_views": "昨日 6 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/11/23/179543312230374902.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/11/23/179543312230374902.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22467122"
-    },
-    {
-      "district": "大安區",
-      "title": "捷運忠孝復興2分【秒殺租案】獨洗★台電★補助洽★乾溼分離",
-      "kind": "獨立套房",
-      "price": "16,000 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "7坪 4F/4F",
-      "address": "大安區-大安路一段",
-      "refresh_time": "3小時內更新",
-      "yesterday_views": "昨日 35 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/03/10/177312409194640202.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22585679"
-    },
-    {
-      "district": "大安區",
-      "title": "頂加近微風雅緻分租套房",
-      "kind": "分租套房",
-      "price": "16,000 元",
-      "price_contain": "管理費/網路/第四臺等",
-      "size_floor": "6坪 頂樓加蓋/4F",
-      "address": "大安區-市民大道四段74號",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 6 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/11/09/179420173040104709.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22463582"
-    },
-    {
-      "district": "大安區",
-      "title": "📍台電大樓站｜師大商圈｜屋況乾淨｜⭐️小宇⭐",
-      "kind": "分租套房",
-      "price": "16,000 元",
-      "price_contain": "網路",
-      "size_floor": "6坪 4F/4F",
-      "address": "大安區-師大路135巷",
-      "refresh_time": "13小時內更新",
-      "yesterday_views": "昨日 8 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-25/3371106.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22575187"
     },
     {
       "district": "大安區",
@@ -659,9 +542,9 @@
       "price_contain": "無",
       "size_floor": "6坪 3F/3F",
       "address": "大安區-羅斯福路三段",
-      "refresh_time": "16小時內更新",
+      "refresh_time": "6小時內更新",
       "yesterday_views": "昨日 8 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/09/30/179073281833647107.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/09/30/179073281833647107.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22090340"
     },
     {
@@ -672,10 +555,23 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "4坪 2F/4F",
       "address": "大安區-樂業街159巷",
-      "refresh_time": "20小時內更新",
+      "refresh_time": "8小時內更新",
       "yesterday_views": "昨日 4 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/07/04/178313034705526607.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22503415"
+    },
+    {
+      "district": "大安區",
+      "title": "📍台電大樓站｜師大商圈｜屋況乾淨｜⭐️小宇⭐",
+      "kind": "分租套房",
+      "price": "16,000 元",
+      "price_contain": "網路",
+      "size_floor": "6坪 4F/4F",
+      "address": "大安區-師大路135巷",
+      "refresh_time": "24小時內更新",
+      "yesterday_views": "昨日 8 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/video/cover/2026-12-25/3371106.png!510x400.jpg",
+      "url": "https://rent.591.com.tw/22575187"
     },
     {
       "district": "大安區",
@@ -685,9 +581,9 @@
       "price_contain": "無",
       "size_floor": "6坪 4F/4F",
       "address": "大安區-大安路一段51巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 18 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/11/29/179592302109329505.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/11/29/179592302109329505.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22489325"
     },
     {
@@ -698,10 +594,23 @@
       "price_contain": "水費/網路",
       "size_floor": "10坪 2F/4F",
       "address": "大安區-信義路四段74巷6弄",
-      "refresh_time": "6小時內更新",
+      "refresh_time": "50分鐘內更新",
       "yesterday_views": "昨日 60 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/28/179844476555816603.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/28/179844476555816603.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22587012"
+    },
+    {
+      "district": "大安區",
+      "title": "🔥大安站🏡低樓層優質採光大套房💡只收冷氣費含水網路",
+      "kind": "獨立套房",
+      "price": "16,499 元",
+      "price_contain": "水費/網路",
+      "size_floor": "10坪 2F/4F",
+      "address": "大安區-信義路四段74巷6弄",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 27 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/28/179843833552226008.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22585998"
     },
     {
       "district": "大安區",
@@ -711,9 +620,9 @@
       "price_contain": "水費/網路",
       "size_floor": "10坪 2F/4F",
       "address": "大安區-信義路四段74巷6弄",
-      "refresh_time": "7小時內更新",
+      "refresh_time": "4小時內更新",
       "yesterday_views": "昨日 70 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/16/179741326377080905.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/16/179741326377080905.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22528172"
     },
     {
@@ -724,23 +633,23 @@
       "price_contain": "水費/網路",
       "size_floor": "6坪 頂樓加蓋/4F",
       "address": "大安區-通化街19巷6弄",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 40 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/02/179619080096967607.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22443683"
     },
     {
       "district": "大安區",
-      "title": "MRT忠孝敦化站/生活機能優/代收垃圾",
+      "title": "MRT科技大樓站^^限租女生",
       "kind": "分租套房",
       "price": "16,500 元",
       "price_contain": "水費/網路/第四臺",
-      "size_floor": "5坪 2F/4F",
-      "address": "大安區-大安路一段51巷",
-      "refresh_time": "18小時內更新",
-      "yesterday_views": "昨日 6 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/10/05/179117602253246002.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22525512"
+      "size_floor": "8坪 2F/4F",
+      "address": "大安區-和平東路二段311巷34弄",
+      "refresh_time": "10分鐘內更新",
+      "yesterday_views": "昨日 10 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2016/02/19/145589419678208702.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22546704"
     },
     {
       "district": "大安區",
@@ -750,10 +659,23 @@
       "price_contain": "無",
       "size_floor": "6坪 2F/4F",
       "address": "大安區-復興南路二段",
-      "refresh_time": "昨日更新",
+      "refresh_time": "36分鐘內更新",
       "yesterday_views": "昨日 6 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/08/179671567018639706.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/08/179671567018639706.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22481102"
+    },
+    {
+      "district": "大安區",
+      "title": "MRT忠孝敦化站/生活機能優/代收垃圾",
+      "kind": "分租套房",
+      "price": "16,500 元",
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "5坪 2F/4F",
+      "address": "大安區-大安路一段51巷",
+      "refresh_time": "5小時內更新",
+      "yesterday_views": "昨日 6 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/10/05/179117602253246002.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22525512"
     },
     {
       "district": "大安區",
@@ -763,7 +685,7 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "7坪 4F/4F",
       "address": "大安區-羅斯福路三段333巷",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "60分鐘內更新",
       "yesterday_views": "昨日 37 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2011/01/14/129499513002716909.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22461824"
@@ -776,7 +698,7 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "7.5坪 4F/4F",
       "address": "大安區-永康街8巷",
-      "refresh_time": "6小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 51 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2021/08/04/162808366982437609.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22461676"
@@ -789,7 +711,7 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "8坪 5F/7F",
       "address": "大安區-光復南路72巷7弄",
-      "refresh_time": "19小時內更新",
+      "refresh_time": "5小時內更新",
       "yesterday_views": "昨日 16 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/11/25/179557667515958808.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22576679"
@@ -802,10 +724,23 @@
       "price_contain": "水費/網路",
       "size_floor": "7坪 4F/5F",
       "address": "大安區-臥龍街188巷1號",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "60分鐘內更新",
       "yesterday_views": "昨日 83 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2022/05/27/165358161069056948.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-31/3376459.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22600698"
+    },
+    {
+      "district": "大安區",
+      "title": "近捷運信義安和【優質租案】流理台★對外窗★獨洗衣機",
+      "kind": "獨立套房",
+      "price": "17,000 元",
+      "price_contain": "水費",
+      "size_floor": "3坪 4F/4F",
+      "address": "大安區-臨江街",
+      "refresh_time": "2小時內更新",
+      "yesterday_views": "昨日 4 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/21/179786791337256006.png!510x400.jpg",
+      "url": "https://rent.591.com.tw/22546772"
     },
     {
       "district": "大安區",
@@ -815,10 +750,23 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "5坪 5F/7F",
       "address": "大安區-忠孝東路三段217巷4弄",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 29 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/10/26/179300176423441504.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/10/26/179300176423441504.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22550971"
+    },
+    {
+      "district": "大安區",
+      "title": "捷運信義安和101通化街1樓雙人全新套房",
+      "kind": "獨立套房",
+      "price": "17,000 元",
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "10.8坪 1F/4F",
+      "address": "大安區-通化街98巷",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 22 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2021/08/29/163022634325093403.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22517698"
     },
     {
       "district": "大安區",
@@ -828,10 +776,23 @@
       "price_contain": "水費/網路",
       "size_floor": "5坪 4F/4F",
       "address": "大安區-大安路一段51巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 10 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/10/27/179308290329876701.jpeg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/10/27/179308290329876701.jpeg!510x400.jpg",
       "url": "https://rent.591.com.tw/22567657"
+    },
+    {
+      "district": "大安區",
+      "title": "捷運科技大樓站/租屋補助/家具齊全/採光明亮/格局方正",
+      "kind": "獨立套房",
+      "price": "17,498 元",
+      "price_contain": "水費/網路",
+      "size_floor": "7坪 5F/5F",
+      "address": "大安區-瑞安街",
+      "refresh_time": "4小時內更新",
+      "yesterday_views": "昨日 7 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/22/179791011264140106.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22556762"
     },
     {
       "district": "大安區",
@@ -841,9 +802,9 @@
       "price_contain": "無",
       "size_floor": "6坪 5F/5F",
       "address": "大安區-瑞安街",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 7 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/04/01/177503228100235407.jpeg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/04/01/177503228100235407.jpeg!510x400.jpg",
       "url": "https://rent.591.com.tw/21130710"
     },
     {
@@ -854,9 +815,9 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "7坪 5F/5F",
       "address": "大安區-瑞安街",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 14 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/24/179807955277019703.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/24/179807955277019703.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22567228"
     },
     {
@@ -867,23 +828,10 @@
       "price_contain": "網路/第四臺",
       "size_floor": "8坪 2F/3F",
       "address": "大安區-通化街39巷49弄",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 20 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/06/23/178221321942148700.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22561483"
-    },
-    {
-      "district": "大安區",
-      "title": "信義安和站/租補洽/可寵/獨洗衣機/垃圾代收",
-      "kind": "獨立套房",
-      "price": "17,999 元",
-      "price_contain": "網路/第四臺",
-      "size_floor": "7坪 2F/4F",
-      "address": "大安區-通化街39巷49弄",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 6 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/09/179681735966082307.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22489246"
     },
     {
       "district": "大安區",
@@ -893,10 +841,62 @@
       "price_contain": "網路/第四臺",
       "size_floor": "7坪 2F/3F",
       "address": "大安區-通化街39巷49弄",
-      "refresh_time": "6小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 16 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/07/179661685401671801.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/07/179661685401671801.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22572756"
+    },
+    {
+      "district": "大安區",
+      "title": "信義安和站/租補洽/可寵/獨洗衣機/垃圾代收",
+      "kind": "獨立套房",
+      "price": "17,999 元",
+      "price_contain": "網路/第四臺",
+      "size_floor": "7坪 2F/4F",
+      "address": "大安區-通化街39巷49弄",
+      "refresh_time": "5小時內更新",
+      "yesterday_views": "昨日 6 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/09/179681735966082307.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22489246"
+    },
+    {
+      "district": "大安區",
+      "title": "搶‼️信義安和捷運套房獨洗廚房系統櫃明亮通風全新整理雙邊開窗",
+      "kind": "獨立套房",
+      "price": "18,000 元",
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "5.3坪 4F/4F",
+      "address": "大安區-臨江街",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 13 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-18/3363814.png!510x400.jpg",
+      "url": "https://rent.591.com.tw/22540820"
+    },
+    {
+      "district": "大安區",
+      "title": "可租補/忠孝敦化站電梯套房/垃圾代收/有陽台",
+      "kind": "獨立套房",
+      "price": "18,000 元",
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "4坪 3F/7F",
+      "address": "大安區-敦化南路一段187巷",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "暫無資料",
+      "cover_img": "https://img2.591.com.tw/video/cover/2025-07-22/2414951.png!510x400.jpg",
+      "url": "https://rent.591.com.tw/22603307"
+    },
+    {
+      "district": "大安區",
+      "title": "適合工作室、小型辦公室、保全管理、忠孝復興站",
+      "kind": "獨立套房",
+      "price": "18,000 元",
+      "price_contain": "無",
+      "size_floor": "8坪 10F/12F",
+      "address": "大安區-忠孝東路四段49巷4弄",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 16 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2025/11/26/176413354743954707.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22463514"
     },
     {
       "district": "大安區",
@@ -906,7 +906,7 @@
       "price_contain": "水費/網路",
       "size_floor": "8坪 7F/7F",
       "address": "大安區-新生南路三段",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 30 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2024/08/21/172417222357853904.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22440398"
@@ -919,23 +919,10 @@
       "price_contain": "無",
       "size_floor": "15坪 4F/5F",
       "address": "大安區-羅斯福路二段77巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 63 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/22/179793095970371402.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/22/179793095970371402.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22571001"
-    },
-    {
-      "district": "大安區",
-      "title": "適合工作室、小型辦公室、保全管理、忠孝復興站",
-      "kind": "獨立套房",
-      "price": "18,000 元",
-      "price_contain": "無",
-      "size_floor": "8坪 10F/12F",
-      "address": "大安區-忠孝東路四段49巷4弄",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 16 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2025/11/26/176413354743954707.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22463514"
     },
     {
       "district": "大安區",
@@ -945,36 +932,23 @@
       "price_contain": "無",
       "size_floor": "6坪 10F/12F",
       "address": "大安區-忠孝東路四段49巷4弄",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 14 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/11/04/179377136070014607.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22577224"
     },
     {
       "district": "大安區",
-      "title": "搶‼️信義安和捷運套房獨洗廚房系統櫃明亮通風全新整理雙邊開窗",
+      "title": "周邊生活配套豐富-復興南路一段-大安站",
       "kind": "獨立套房",
       "price": "18,000 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "5.3坪 4F/4F",
-      "address": "大安區-臨江街",
-      "refresh_time": "6小時內更新",
-      "yesterday_views": "昨日 13 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/video/cover/2026-12-18/3363814.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22540820"
-    },
-    {
-      "district": "大安區",
-      "title": "全新裝潢大安區通化商圈信義安和邊間靜巷三面採光",
-      "kind": "分租套房",
-      "price": "18,000 元",
-      "price_contain": "水費/網路/第四臺等",
-      "size_floor": "12坪 3F/5F",
-      "address": "大安區-通化街123巷6號",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 27 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2024/08/22/172429438340169200.jpeg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22521825"
+      "price_contain": "無",
+      "size_floor": "4坪 12F/14F",
+      "address": "大安區-復興南路一段259號",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 30 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/12/179705560240940706.png!510x400.jpg",
+      "url": "https://rent.591.com.tw/22504027"
     },
     {
       "district": "大安區",
@@ -984,9 +958,9 @@
       "price_contain": "網路",
       "size_floor": "6坪 2F/3F",
       "address": "大安區-通化街39巷49弄",
-      "refresh_time": "14小時內更新",
+      "refresh_time": "2小時內更新",
       "yesterday_views": "昨日 7 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/06/179656521000062205.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/06/179656521000062205.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22590008"
     },
     {
@@ -997,36 +971,10 @@
       "price_contain": "水費/網路",
       "size_floor": "5坪 4F/4F",
       "address": "大安區-泰順街50巷",
-      "refresh_time": "16小時內更新",
+      "refresh_time": "昨日更新",
       "yesterday_views": "昨日 4 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/18/179760119598815904.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/18/179760119598815904.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22541028"
-    },
-    {
-      "district": "大安區",
-      "title": "【大安區捷運東門站套房雅房】限女性.中正國中、金華國小學區",
-      "kind": "分租套房",
-      "price": "18,000 元",
-      "price_contain": "無",
-      "size_floor": "9坪 1F/5F",
-      "address": "大安區-信義路二段10巷",
-      "refresh_time": "18小時內更新",
-      "yesterday_views": "昨日 3 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/05/23/177950730972095406.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22436554"
-    },
-    {
-      "district": "大安區",
-      "title": "#稀有釋出#大雅房#有電梯",
-      "kind": "分租套房",
-      "price": "18,000 元",
-      "price_contain": "網路/第四臺",
-      "size_floor": "9坪 3F/9F",
-      "address": "大安區-敦化南路一段187巷",
-      "refresh_time": "2天前更新",
-      "yesterday_views": "昨日 2 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/10/12/179177565198028707.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22550922"
     },
     {
       "district": "大安區",
@@ -1036,23 +984,10 @@
       "price_contain": "網路",
       "size_floor": "8坪 3F/5F",
       "address": "大安區-建國南路一段304巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 147 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/29/179851634285200403.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/29/179851634285200403.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22591469"
-    },
-    {
-      "district": "大安區",
-      "title": "信義安和❤️公㝢五樓裝潢套房~可租補~陽台獨洗曬~流理台可炊",
-      "kind": "獨立套房",
-      "price": "18,500 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "8坪 5F/5F",
-      "address": "大安區-通化街",
-      "refresh_time": "35分鐘內更新",
-      "yesterday_views": "昨日 20 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/30/179863693118086701.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22601051"
     },
     {
       "district": "大安區",
@@ -1062,10 +997,23 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "8坪 5F/5F",
       "address": "大安區-通化街",
-      "refresh_time": "35分鐘內更新",
+      "refresh_time": "2小時內更新",
       "yesterday_views": "昨日 79 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/30/179863739328540208.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/30/179863739328540208.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22587511"
+    },
+    {
+      "district": "大安區",
+      "title": "信義安和❤️公㝢五樓裝潢套房~可租補~陽台獨洗曬~流理台可炊",
+      "kind": "獨立套房",
+      "price": "18,500 元",
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "8坪 5F/5F",
+      "address": "大安區-通化街",
+      "refresh_time": "2小時內更新",
+      "yesterday_views": "昨日 20 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/30/179863693118086701.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22601051"
     },
     {
       "district": "大安區",
@@ -1075,7 +1023,7 @@
       "price_contain": "無",
       "size_floor": "8坪 5F/5F",
       "address": "大安區-通化街",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "5小時內更新",
       "yesterday_views": "昨日 48 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/12/30/179861644625513609.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22594344"
@@ -1088,9 +1036,9 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "8坪 5F/5F",
       "address": "大安區-通化街",
-      "refresh_time": "8小時內更新",
+      "refresh_time": "20小時內更新",
       "yesterday_views": "昨日 9 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2019/08/30/156715668895765204.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2019/08/30/156715668895765204.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22580429"
     },
     {
@@ -1101,23 +1049,10 @@
       "price_contain": "無",
       "size_floor": "4坪 3F/5F",
       "address": "大安區-四維路208巷",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "60分鐘內更新",
       "yesterday_views": "昨日 108 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/12/16/179735557089114300.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22523971"
-    },
-    {
-      "district": "大安區",
-      "title": "年底大優惠✧樂宅｜大安新生南路｜忠孝新生X台北科技大學X華山",
-      "kind": "分租套房",
-      "price": "18,800 元",
-      "price_contain": "無",
-      "size_floor": "4坪 3F/5F",
-      "address": "大安區-新生南路一段97巷",
-      "refresh_time": "17小時內更新",
-      "yesterday_views": "昨日 66 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/29/179851469826126304.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22191157"
     },
     {
       "district": "大安區",
@@ -1127,9 +1062,9 @@
       "price_contain": "無",
       "size_floor": "8坪 2F/4F",
       "address": "大安區-青田街6巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 20 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/video/cover/2026-12-27/3372021.png!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-27/3372021.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22579872"
     },
     {
@@ -1140,7 +1075,7 @@
       "price_contain": "無",
       "size_floor": "4.5坪 2F/4F",
       "address": "大安區-青田街6巷",
-      "refresh_time": "9小時內更新",
+      "refresh_time": "20小時內更新",
       "yesterday_views": "昨日 9 人瀏覽",
       "cover_img": "https://img1.591.com.tw/video/cover/2026-12-30/3375738.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22599022"
@@ -1153,23 +1088,10 @@
       "price_contain": "無",
       "size_floor": "8坪 2F/4F",
       "address": "大安區-青田街6巷",
-      "refresh_time": "13小時內更新",
+      "refresh_time": "24小時內更新",
       "yesterday_views": "昨日 16 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/12/29/179855823052243004.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22595819"
-    },
-    {
-      "district": "大安區",
-      "title": "可租補/信義安和站/獨立陽台/精美裝潢",
-      "kind": "分租套房",
-      "price": "19,000 元",
-      "price_contain": "無",
-      "size_floor": "8坪 2F/3F",
-      "address": "大安區-通化街39巷50弄",
-      "refresh_time": "16小時內更新",
-      "yesterday_views": "昨日 8 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/22/179794330513188809.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22506294"
     },
     {
       "district": "大安區",
@@ -1179,10 +1101,23 @@
       "price_contain": "無",
       "size_floor": "8坪 1F/3F",
       "address": "大安區-通化街39巷50弄",
-      "refresh_time": "16小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 4 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/12/22/179794489735082904.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22560372"
+    },
+    {
+      "district": "大安區",
+      "title": "可租補/信義安和站/獨立陽台/精美裝潢",
+      "kind": "分租套房",
+      "price": "19,000 元",
+      "price_contain": "無",
+      "size_floor": "8坪 2F/3F",
+      "address": "大安區-通化街39巷50弄",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 8 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/22/179794330513188809.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22506294"
     },
     {
       "district": "大安區",
@@ -1194,7 +1129,7 @@
       "address": "大安區-泰順街50巷",
       "refresh_time": "2天前更新",
       "yesterday_views": "昨日 17 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/05/179645160230750606.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/05/179645160230750606.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22463097"
     },
     {
@@ -1205,7 +1140,7 @@
       "price_contain": "水費/電費/網路等",
       "size_floor": "5坪 2F/5F",
       "address": "大安區-通化街162巷",
-      "refresh_time": "16小時內更新",
+      "refresh_time": "昨日更新",
       "yesterday_views": "昨日 7 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2025/09/02/175677973199536107.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22581321"
@@ -1218,23 +1153,10 @@
       "price_contain": "水費/網路/第四臺等",
       "size_floor": "6坪 3F/4F",
       "address": "大安區-仁愛路三段123巷13弄",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 24 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/23/179803442289682400.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/23/179803442289682400.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22565964"
-    },
-    {
-      "district": "大安區",
-      "title": "近古亭站/獨立洗衣機/貓咪友善/一房一廳/台電計價",
-      "kind": "獨立套房",
-      "price": "19,999 元",
-      "price_contain": "管理費/水費/網路",
-      "size_floor": "10坪 頂樓加蓋/7F",
-      "address": "大安區-潮州街",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 57 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/28/179844612702868901.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22587203"
     },
     {
       "district": "大安區",
@@ -1244,7 +1166,7 @@
       "price_contain": "無",
       "size_floor": "9.8坪 4F/6F",
       "address": "大安區-師大路68巷",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "30分鐘內更新",
       "yesterday_views": "昨日 64 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/18/179759646161288801.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22540681"
@@ -1257,7 +1179,7 @@
       "price_contain": "網路",
       "size_floor": "13坪 4F/4F",
       "address": "大安區-永康街",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 38 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/07/31/178550936066885905.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/21743300"
@@ -1270,23 +1192,10 @@
       "price_contain": "管理費/水費",
       "size_floor": "10坪 頂樓加蓋/7F",
       "address": "大安區-潮州街",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 37 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/12/17/179743760063091707.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22529911"
-    },
-    {
-      "district": "大安區",
-      "title": "四維路🧡一年起租🧡可烹飪🧡輕奢美宅",
-      "kind": "分租套房",
-      "price": "20,000 元",
-      "price_contain": "無",
-      "size_floor": "6坪 6F/7F",
-      "address": "大安區-四維路14巷13號",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 42 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/25/179819230185248301.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22574675"
     },
     {
       "district": "大安區",
@@ -1296,7 +1205,7 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "8坪 4F/16F",
       "address": "大安區-復興南路一段",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 16 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/11/24/179549394860496804.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22576506"
@@ -1309,9 +1218,9 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "5坪 5F/6F",
       "address": "松山區-南京東路五段291巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 85 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2018/09/03/153596053542486109.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2018/09/03/153596053542486109.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22598792"
     },
     {
@@ -1322,7 +1231,7 @@
       "price_contain": "水費/網路/瓦斯費",
       "size_floor": "4坪 3F/4F",
       "address": "松山區-南京東路四段133巷",
-      "refresh_time": "18小時內更新",
+      "refresh_time": "4小時內更新",
       "yesterday_views": "昨日 18 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2024/11/20/173207296864130005.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22438002"
@@ -1335,7 +1244,7 @@
       "price_contain": "水費/網路/第四臺等",
       "size_floor": "7坪 4F/4F",
       "address": "松山區-民權東路三段103巷24弄",
-      "refresh_time": "18小時內更新",
+      "refresh_time": "昨日更新",
       "yesterday_views": "昨日 34 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/29/179848397399152807.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22546795"
@@ -1348,9 +1257,9 @@
       "price_contain": "水費",
       "size_floor": "5坪 4F/4F",
       "address": "松山區-新東街26巷",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "5小時內更新",
       "yesterday_views": "昨日 99 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/29/179853867137819507.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/29/179853867137819507.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22594317"
     },
     {
@@ -1361,10 +1270,23 @@
       "price_contain": "水費",
       "size_floor": "6坪 4F/5F",
       "address": "松山區-市民大道四段",
-      "refresh_time": "2天前更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 6 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/11/12/179447991767575805.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/11/12/179447991767575805.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22533273"
+    },
+    {
+      "district": "松山區",
+      "title": "近捷運南京三民生活機能優越交通便捷位1樓免爬梯",
+      "kind": "獨立套房",
+      "price": "11,000 元",
+      "price_contain": "管理費/水費/網路等",
+      "size_floor": "6坪 1F/5F",
+      "address": "松山區-市民大道五段",
+      "refresh_time": "2小時內更新",
+      "yesterday_views": "昨日 67 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2025/10/17/176069006108715807.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22599292"
     },
     {
       "district": "松山區",
@@ -1374,7 +1296,7 @@
       "price_contain": "無",
       "size_floor": "6坪 5F/5F",
       "address": "松山區-市民大道四段",
-      "refresh_time": "16小時內更新",
+      "refresh_time": "6小時內更新",
       "yesterday_views": "昨日 12 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/10/27/179306858813699708.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22239320"
@@ -1387,9 +1309,9 @@
       "price_contain": "網路/第四臺",
       "size_floor": "8坪 5F/5F",
       "address": "松山區-松河街",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 88 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2008/05/25/1211683167109.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2008/05/25/1211683167109.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22595759"
     },
     {
@@ -1400,7 +1322,7 @@
       "price_contain": "水費/網路/瓦斯費",
       "size_floor": "7坪 頂樓加蓋/4F",
       "address": "松山區-松山路119巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 20 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/08/179673972826679205.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22483704"
@@ -1413,23 +1335,10 @@
       "price_contain": "第四臺",
       "size_floor": "5.1坪 4F/4F",
       "address": "松山區-八德路三段106巷",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "60分鐘內更新",
       "yesterday_views": "昨日 110 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/04/16/177631288489409003.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/04/16/177631288489409003.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22576539"
-    },
-    {
-      "district": "松山區",
-      "title": "台北小巨蛋站步行10分🚇衛浴開窗🪟獨曬👕含網路",
-      "kind": "分租套房",
-      "price": "11,600 元",
-      "price_contain": "網路",
-      "size_floor": "3坪 4F/4F",
-      "address": "松山區-八德路三段106巷",
-      "refresh_time": "2天前更新",
-      "yesterday_views": "昨日 5 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/21/179783867112684008.jpeg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22552508"
     },
     {
       "district": "松山區",
@@ -1439,9 +1348,9 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "6.3坪 3F/4F",
       "address": "松山區-永吉路180巷42弄",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 15 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2025/03/11/174169266446715708.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2025/03/11/174169266446715708.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22581245"
     },
     {
@@ -1452,7 +1361,7 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "6坪 頂樓加蓋/4F",
       "address": "松山區-撫遠街",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 40 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/11/16/179484020322910000.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22565127"
@@ -1465,7 +1374,7 @@
       "price_contain": "無",
       "size_floor": "5坪 頂樓加蓋/4F",
       "address": "松山區-民生東路五段",
-      "refresh_time": "10小時內更新",
+      "refresh_time": "21小時內更新",
       "yesterday_views": "昨日 15 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/12/25/179820907566903207.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22575646"
@@ -1478,9 +1387,9 @@
       "price_contain": "水費/瓦斯費",
       "size_floor": "7坪 頂樓加蓋/4F",
       "address": "松山區-光復南路17巷39號",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 87 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/30/179861064359006205.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/30/179861064359006205.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22592029"
     },
     {
@@ -1491,10 +1400,10 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "6坪 頂樓加蓋/4F",
       "address": "松山區-南京東路四段120巷29弄",
-      "refresh_time": "15小時內更新",
-      "yesterday_views": "昨日 35 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/30/179860755690404205.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22591762"
+      "refresh_time": "12分鐘內更新",
+      "yesterday_views": "昨日 24 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/30/179860677806097809.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22597937"
     },
     {
       "district": "松山區",
@@ -1504,23 +1413,10 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "6坪 頂樓加蓋/4F",
       "address": "松山區-南京東路四段120巷29弄",
-      "refresh_time": "15小時內更新",
-      "yesterday_views": "昨日 24 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/30/179860677806097809.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22597937"
-    },
-    {
-      "district": "松山區",
-      "title": "光復北路-雅房出租,鄰近小巨蛋,學區",
-      "kind": "分租套房",
-      "price": "12,500 元",
-      "price_contain": "管理費/水費/電費等",
-      "size_floor": "10坪 2F/7F",
-      "address": "松山區-光復北路60巷",
-      "refresh_time": "2天前更新",
-      "yesterday_views": "昨日 31 人瀏覽",
-      "cover_img": "https://images.591.com.tw/index/house/newVersion/noImgBigNew.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22592613"
+      "refresh_time": "6小時內更新",
+      "yesterday_views": "暫無資料",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/30/179860755690404205.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22602419"
     },
     {
       "district": "松山區",
@@ -1530,7 +1426,7 @@
       "price_contain": "無",
       "size_floor": "4坪 頂樓加蓋/5F",
       "address": "松山區-八德路三段158巷7弄",
-      "refresh_time": "13天前更新",
+      "refresh_time": "14天前更新",
       "yesterday_views": "昨日 98 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2025/08/07/175453341407541700.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22479505"
@@ -1543,9 +1439,9 @@
       "price_contain": "水費/網路/瓦斯費",
       "size_floor": "9坪 4F/5F",
       "address": "松山區-新東街6巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 64 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/11/27/179574543557246006.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/11/27/179574543557246006.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22587755"
     },
     {
@@ -1556,7 +1452,7 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "7坪 1F/14F",
       "address": "松山區-八德路四段",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 24 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2021/05/09/162055974818107362.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22523405"
@@ -1565,27 +1461,14 @@
       "district": "松山區",
       "title": "★稀有市中心靜巷一樓大房★近大巨蛋★免佣金★代收垃圾",
       "kind": "分租套房",
-      "price": "13,500 元",
+      "price": "13,900 元",
       "price_contain": "管理費/水費/網路等",
       "size_floor": "6坪 1F/4F",
       "address": "松山區-八德路四段72巷10弄",
-      "refresh_time": "12小時內更新",
+      "refresh_time": "8小時內更新",
       "yesterday_views": "昨日 34 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/26/179826698762392209.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22577521"
-    },
-    {
-      "district": "松山區",
-      "title": "💁‍♀️限女性/捷運小巨蛋站大坪數雅房/可養貓",
-      "kind": "分租套房",
-      "price": "14,000 元",
-      "price_contain": "無",
-      "size_floor": "6坪 頂樓加蓋/4F",
-      "address": "松山區-寧安街1巷",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 12 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2025/11/29/176442951625187408.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22514793"
     },
     {
       "district": "松山區",
@@ -1595,10 +1478,23 @@
       "price_contain": "管理費/網路/第四臺等",
       "size_floor": "5坪 1F/5F",
       "address": "松山區-松河街240號",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 7 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/08/12/178654082404049709.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22535861"
+    },
+    {
+      "district": "松山區",
+      "title": "💁‍♀️限女性/捷運小巨蛋站大坪數雅房/可養貓",
+      "kind": "分租套房",
+      "price": "14,000 元",
+      "price_contain": "無",
+      "size_floor": "6坪 頂樓加蓋/4F",
+      "address": "松山區-寧安街1巷",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 12 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2025/11/29/176442951625187408.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22514793"
     },
     {
       "district": "松山區",
@@ -1608,9 +1504,9 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "5坪 2F/5F",
       "address": "松山區-八德路四段204巷7弄23號",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "16小時內更新",
       "yesterday_views": "昨日 33 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2025/11/14/176309042633388004.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2025/11/14/176309042633388004.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22576484"
     },
     {
@@ -1621,7 +1517,7 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "5坪 1F/3F",
       "address": "松山區-永吉路225巷5弄",
-      "refresh_time": "10小時內更新",
+      "refresh_time": "22小時內更新",
       "yesterday_views": "昨日 5 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/16/179740609484286802.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/21985595"
@@ -1634,9 +1530,9 @@
       "price_contain": "管理費",
       "size_floor": "10坪 B1/7F",
       "address": "松山區-光復南路13巷",
-      "refresh_time": "20小時內更新",
+      "refresh_time": "昨日更新",
       "yesterday_views": "昨日 19 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2024/02/19/170831464504589206.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2024/02/19/170831464504589206.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22466327"
     },
     {
@@ -1647,7 +1543,7 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "5坪 1F/5F",
       "address": "松山區-松河街",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "5小時內更新",
       "yesterday_views": "昨日 12 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/11/20/179518608562063209.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22384274"
@@ -1660,10 +1556,23 @@
       "price_contain": "管理費/水費/電費等",
       "size_floor": "8坪 5F/5F",
       "address": "松山區-南京東路五段66巷3弄",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "60分鐘內更新",
       "yesterday_views": "昨日 96 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/14/179722913477744800.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/14/179722913477744800.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22513624"
+    },
+    {
+      "district": "松山區",
+      "title": "鉑斯✅松山捷運站✅松河街美套房可開伙-租補-入籍",
+      "kind": "分租套房",
+      "price": "15,000 元",
+      "price_contain": "無",
+      "size_floor": "7坪 1F/5F",
+      "address": "松山區-松河街",
+      "refresh_time": "6小時內更新",
+      "yesterday_views": "昨日 4 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/09/14/178937278774706304.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22011342"
     },
     {
       "district": "松山區",
@@ -1673,9 +1582,9 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "3.5坪 1F/4F",
       "address": "松山區-寶清街101巷",
-      "refresh_time": "13小時內更新",
+      "refresh_time": "24小時內更新",
       "yesterday_views": "昨日 10 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/15/179731588549061100.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/15/179731588549061100.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22520576"
     },
     {
@@ -1686,7 +1595,7 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "5坪 4F/4F",
       "address": "松山區-延吉街",
-      "refresh_time": "14小時內更新",
+      "refresh_time": "昨日更新",
       "yesterday_views": "昨日 5 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/10/179688653974906008.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22532611"
@@ -1712,36 +1621,10 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "6坪 3F/4F",
       "address": "松山區-八德路四段72巷14弄4號",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "60分鐘內更新",
       "yesterday_views": "昨日 56 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2022/07/03/165684783104960402.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22568408"
-    },
-    {
-      "district": "松山區",
-      "title": "🔥可租補/捷運小巨蛋站/靜巷採光套房/獨立洗衣機",
-      "kind": "分租套房",
-      "price": "15,500 元",
-      "price_contain": "網路",
-      "size_floor": "5坪 4F/4F",
-      "address": "松山區-南京東路四段53巷5弄",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 12 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-03/3342790.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22445640"
-    },
-    {
-      "district": "松山區",
-      "title": "小巨蛋1號口2分鐘✨可租補＋獨洗採光套房｜台電計費・水泥隔間",
-      "kind": "分租套房",
-      "price": "15,500 元",
-      "price_contain": "網路",
-      "size_floor": "5坪 4F/4F",
-      "address": "松山區-南京東路四段53巷5弄1號",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 12 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/11/179697015246179604.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22487812"
     },
     {
       "district": "松山區",
@@ -1751,10 +1634,36 @@
       "price_contain": "水費/網路/清潔費",
       "size_floor": "7坪 2F/4F",
       "address": "松山區-八德路四段245巷32弄15號",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 10 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2017/03/30/149084465121183309.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22584410"
+    },
+    {
+      "district": "松山區",
+      "title": "小巨蛋1號口2分鐘✨可租補＋獨洗採光套房｜台電計費・水泥隔間",
+      "kind": "分租套房",
+      "price": "15,500 元",
+      "price_contain": "網路",
+      "size_floor": "5坪 4F/4F",
+      "address": "松山區-南京東路四段53巷5弄1號",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 12 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/11/179697015246179604.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22487812"
+    },
+    {
+      "district": "松山區",
+      "title": "旺德美客§可租補§女生雅房§質感設計§大巨蛋",
+      "kind": "分租套房",
+      "price": "15,500 元",
+      "price_contain": "水費/網路/第四臺等",
+      "size_floor": "4.5坪 3F/4F",
+      "address": "松山區-光復南路32巷",
+      "refresh_time": "5小時內更新",
+      "yesterday_views": "昨日 3 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/23/179800322151163903.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22563168"
     },
     {
       "district": "松山區",
@@ -1764,9 +1673,9 @@
       "price_contain": "網路/第四臺/瓦斯費等",
       "size_floor": "7坪 4F/4F",
       "address": "松山區-寧安街1巷4號",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 7 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/11/24/179546235119779909.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/11/24/179546235119779909.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22572915"
     },
     {
@@ -1777,23 +1686,23 @@
       "price_contain": "無",
       "size_floor": "7坪 頂樓加蓋/4F",
       "address": "松山區-民生東路四段",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "35分鐘內更新",
       "yesterday_views": "昨日 31 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/18/179757299835001107.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22580942"
     },
     {
       "district": "松山區",
-      "title": "美樂*民生社區*可報稅*採光通風*機能優*垃圾代收*台電",
-      "kind": "分租套房",
+      "title": "南京三民★女性專屬★警衛★垃圾代收★電梯★開伙★全新裝潢",
+      "kind": "獨立套房",
       "price": "15,999 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "7坪 頂樓加蓋/4F",
-      "address": "松山區-民生東路四段",
-      "refresh_time": "12小時內更新",
-      "yesterday_views": "昨日 13 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/10/179689772160432308.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22494849"
+      "price_contain": "無",
+      "size_floor": "5坪 7F/12F",
+      "address": "松山區-南京東路五段",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "暫無資料",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/31/179868697559797605.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22602933"
     },
     {
       "district": "松山區",
@@ -1803,7 +1712,7 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "7坪 5F/5F",
       "address": "松山區-民生東路四段",
-      "refresh_time": "2天前更新",
+      "refresh_time": "3天前更新",
       "yesterday_views": "昨日 119 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/10/179689423447977905.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22494469"
@@ -1816,23 +1725,23 @@
       "price_contain": "管理費/網路/清潔費",
       "size_floor": "6.5坪 7F/12F",
       "address": "松山區-南京東路五段",
-      "refresh_time": "7小時內更新",
+      "refresh_time": "2小時內更新",
       "yesterday_views": "昨日 218 人瀏覽",
       "cover_img": "https://img2.591.com.tw/video/cover/2026-12-27/3372695.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22582921"
     },
     {
       "district": "松山區",
-      "title": "🚅南京三民站6.5❤️包第四台網路❤️代收垃圾6",
+      "title": "近忠孝復興工作室",
       "kind": "獨立套房",
       "price": "16,000 元",
-      "price_contain": "管理費/網路/第四臺等",
-      "size_floor": "6坪 4F/7F",
-      "address": "松山區-光復北路",
-      "refresh_time": "34分鐘內更新",
-      "yesterday_views": "昨日 42 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/video/cover/2026-04-24/3053911.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22546951"
+      "price_contain": "無",
+      "size_floor": "8坪 2F/12F",
+      "address": "松山區-復興南路一段",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 14 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/11/30/179597453831763605.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22484364"
     },
     {
       "district": "松山區",
@@ -1842,7 +1751,7 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "7坪 5F/5F",
       "address": "松山區-民生東路四段101號",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "60分鐘內更新",
       "yesterday_views": "昨日 26 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/10/179686731102323301.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22491062"
@@ -1855,9 +1764,9 @@
       "price_contain": "水費/清潔費",
       "size_floor": "6坪 4F/5F",
       "address": "松山區-市民大道四段19號",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 10 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/27/179835025724151705.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/27/179835025724151705.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22579112"
     },
     {
@@ -1868,7 +1777,7 @@
       "price_contain": "無",
       "size_floor": "7坪 4F/7F",
       "address": "松山區-敦化北路120巷18號",
-      "refresh_time": "10小時內更新",
+      "refresh_time": "9小時內更新",
       "yesterday_views": "昨日 52 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/11/19/179508667627729602.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22377973"
@@ -1881,10 +1790,23 @@
       "price_contain": "管理費/網路",
       "size_floor": "7坪 2F/6F",
       "address": "松山區-八德路四段181巷22號",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 32 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/17/179748658252638401.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/17/179748658252638401.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22503715"
+    },
+    {
+      "district": "松山區",
+      "title": "小巨蛋站5分，獨立陽台洗衣機，垃圾代收，對外窗採光通風",
+      "kind": "獨立套房",
+      "price": "16,500 元",
+      "price_contain": "水費/網路/第四臺等",
+      "size_floor": "5坪 4F/4F",
+      "address": "松山區-八德路三段99巷",
+      "refresh_time": "2小時內更新",
+      "yesterday_views": "昨日 17 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-23/3368357.png!510x400.jpg",
+      "url": "https://rent.591.com.tw/22562476"
     },
     {
       "district": "松山區",
@@ -1894,7 +1816,7 @@
       "price_contain": "水費/網路/第四臺等",
       "size_floor": "8坪 4F/4F",
       "address": "松山區-八德路三段99巷",
-      "refresh_time": "35分鐘內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 66 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/12/13/179713706509499904.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22596246"
@@ -1907,7 +1829,7 @@
       "price_contain": "管理費/水費/網路",
       "size_floor": "7坪 3F/15F",
       "address": "松山區-南京東路五段",
-      "refresh_time": "15小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 31 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/27/179836434844059307.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22581710"
@@ -1920,9 +1842,9 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "5坪 4F/4F",
       "address": "松山區-八德路三段99巷",
-      "refresh_time": "18小時內更新",
+      "refresh_time": "昨日更新",
       "yesterday_views": "昨日 3 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/24/179807473917921508.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/24/179807473917921508.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22566880"
     },
     {
@@ -1933,9 +1855,9 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "7坪 3F/5F",
       "address": "松山區-復興南路一段",
-      "refresh_time": "18小時內更新",
+      "refresh_time": "昨日更新",
       "yesterday_views": "昨日 66 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/11/09/179415374592528607.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/11/09/179415374592528607.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22459793"
     },
     {
@@ -1948,7 +1870,7 @@
       "address": "松山區-南京東路五段",
       "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 22 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/video/cover/2026-12-23/3369119.png!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-23/3369119.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22583399"
     },
     {
@@ -1959,7 +1881,7 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "7坪 3F/14F",
       "address": "松山區-復興北路",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 35 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/16/179739870910237303.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22525922"
@@ -1972,23 +1894,23 @@
       "price_contain": "水費/網路/第四臺等",
       "size_floor": "8坪 4F/5F",
       "address": "松山區-南京東路五段123巷6弄",
-      "refresh_time": "14小時內更新",
+      "refresh_time": "昨日更新",
       "yesterday_views": "昨日 15 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2015/02/11/142363620664167002.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2015/02/11/142363620664167002.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/15689792"
     },
     {
       "district": "松山區",
-      "title": "捷運松山★超值大空間★可寵★獨洗★變頻冷氣★採光佳★一層一戶",
+      "title": "捷運中山國中4分【優質租案】有管理★垃圾代收★雙採光",
       "kind": "獨立套房",
-      "price": "17,990 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "8坪 3F/3F",
-      "address": "松山區-饒河街61巷1弄",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 22 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/11/22/179533501462037809.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22489341"
+      "price": "17,999 元",
+      "price_contain": "無",
+      "size_floor": "8坪 5F/12F",
+      "address": "松山區-民生東路三段",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 16 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2025/07/11/175223551288003206.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/19278998"
     },
     {
       "district": "松山區",
@@ -1998,7 +1920,7 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "7坪 1F/8F",
       "address": "松山區-八德路四段91巷3弄",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "5小時內更新",
       "yesterday_views": "昨日 21 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/11/25/179559294999037702.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22530657"
@@ -2011,23 +1933,10 @@
       "price_contain": "清潔費",
       "size_floor": "12坪 4F/7F",
       "address": "松山區-敦化北路4巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 439 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/26/179826218327864903.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/26/179826218327864903.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22573965"
-    },
-    {
-      "district": "松山區",
-      "title": "八德路四段精緻小套房",
-      "kind": "獨立套房",
-      "price": "18,000 元",
-      "price_contain": "管理費/水費/網路等",
-      "size_floor": "7坪 1F/7F",
-      "address": "松山區-八德路四段91巷3弄",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 43 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2022/01/27/164327649137268801.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22576307"
     },
     {
       "district": "松山區",
@@ -2037,23 +1946,23 @@
       "price_contain": "電費",
       "size_floor": "9坪 12F/16F",
       "address": "松山區-敦化北路100號",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 74 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/11/13/179449958077276608.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/11/13/179449958077276608.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22519000"
     },
     {
       "district": "松山區",
-      "title": "松山民生機場公寓分租套房/生活機能佳/含水費/網路/第四台",
-      "kind": "分租套房",
+      "title": "八德路四段精緻小套房",
+      "kind": "獨立套房",
       "price": "18,000 元",
-      "price_contain": "水費/網路/第四臺等",
-      "size_floor": "7坪 5F/5F",
-      "address": "松山區-民生東路四段",
-      "refresh_time": "5小時內更新",
-      "yesterday_views": "昨日 3 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/10/179690053803115909.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22495107"
+      "price_contain": "管理費/水費/網路等",
+      "size_floor": "7坪 1F/7F",
+      "address": "松山區-八德路四段91巷3弄",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 43 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2022/01/27/164327649137268801.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22576307"
     },
     {
       "district": "松山區",
@@ -2063,10 +1972,23 @@
       "price_contain": "無",
       "size_floor": "7坪 2F/6F",
       "address": "松山區-南京東路五段250巷",
-      "refresh_time": "17小時內更新",
+      "refresh_time": "6小時內更新",
       "yesterday_views": "昨日 6 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/04/179635392881685406.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22455942"
+    },
+    {
+      "district": "松山區",
+      "title": "松山民生機場公寓分租套房/生活機能佳/含水費/網路/第四台",
+      "kind": "分租套房",
+      "price": "18,000 元",
+      "price_contain": "水費/網路/第四臺等",
+      "size_floor": "7坪 5F/5F",
+      "address": "松山區-民生東路四段",
+      "refresh_time": "16小時內更新",
+      "yesterday_views": "昨日 3 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/10/179690053803115909.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22495107"
     },
     {
       "district": "松山區",
@@ -2076,23 +1998,10 @@
       "price_contain": "水費/第四臺",
       "size_floor": "12坪 2F/3F",
       "address": "松山區-八德路二段410巷",
-      "refresh_time": "15小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 7 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2025/10/02/175940966192640806.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22525902"
-    },
-    {
-      "district": "松山區",
-      "title": "捷運中山國中4分【優質租案】有管理★垃圾代收★雙採光",
-      "kind": "獨立套房",
-      "price": "18,999 元",
-      "price_contain": "無",
-      "size_floor": "8坪 5F/12F",
-      "address": "松山區-民生東路三段",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 16 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2025/07/11/175223551288003206.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/19278998"
     },
     {
       "district": "松山區",
@@ -2102,49 +2011,62 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "7坪 3F/7F",
       "address": "松山區-八德路三段158巷20弄",
-      "refresh_time": "6小時內更新",
+      "refresh_time": "35分鐘內更新",
       "yesterday_views": "昨日 21 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/27/179830089431145009.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/27/179830089431145009.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22579660"
     },
     {
       "district": "松山區",
-      "title": "【民生社區｜民生東路電梯二樓可寵套房】可租補入籍、包水網四",
+      "title": "🔥小巨蛋站🏡優質電梯陽台套房💡含水網第四台包裹垃圾代收",
       "kind": "獨立套房",
-      "price": "19,500 元",
-      "price_contain": "水費",
-      "size_floor": "6.5坪 2F/12F",
-      "address": "松山區-民生東路五段138巷",
-      "refresh_time": "4分鐘內更新",
-      "yesterday_views": "昨日 18 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/09/179680129674552001.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22487332"
+      "price": "19,499 元",
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "7坪 3F/7F",
+      "address": "松山區-八德路三段158巷20弄",
+      "refresh_time": "2小時內更新",
+      "yesterday_views": "昨日 30 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/21/179782951122337703.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22551150"
     },
     {
       "district": "松山區",
-      "title": "萊恩/🏡可租補/電梯大樓/採光/民生社區/可寵",
+      "title": "民生社區｜可寵可租補🔥電梯套房｜垃圾代收｜管理員代收包裹",
       "kind": "獨立套房",
       "price": "19,500 元",
       "price_contain": "水費/網路/第四臺",
-      "size_floor": "9坪 2F/12F",
+      "size_floor": "10坪 2F/12F",
       "address": "松山區-民生東路五段138巷",
-      "refresh_time": "24分鐘內更新",
-      "yesterday_views": "昨日 27 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/05/05/177791064294486903.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22523696"
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 77 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/04/22/177678914161157903.png!510x400.jpg",
+      "url": "https://rent.591.com.tw/22563791"
     },
     {
       "district": "松山區",
-      "title": "艾登|民生社區|可寵可出補|包裹垃圾代收|",
+      "title": "民生社區｜可寵可租補🔥電梯套房｜垃圾代收｜管理員代收包裹",
       "kind": "獨立套房",
       "price": "19,500 元",
-      "price_contain": "管理費/水費/網路等",
-      "size_floor": "7坪 2F/10F",
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "10坪 2F/12F",
       "address": "松山區-民生東路五段138巷",
-      "refresh_time": "29分鐘內更新",
-      "yesterday_views": "昨日 11 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2024/11/27/173271808835025205.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22526740"
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "暫無資料",
+      "cover_img": "https://img2.591.com.tw/house/2026/04/22/177678914161157903.png!510x400.jpg",
+      "url": "https://rent.591.com.tw/22601872"
+    },
+    {
+      "district": "松山區",
+      "title": "民生東路五段｜24H管理員｜民生社區｜垃圾代收｜可寵可租補",
+      "kind": "獨立套房",
+      "price": "19,500 元",
+      "price_contain": "水費",
+      "size_floor": "7坪 2F/9F",
+      "address": "松山區-民生東路五段138巷",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "暫無資料",
+      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-15/3359035.png!510x400.jpg",
+      "url": "https://rent.591.com.tw/22603255"
     },
     {
       "district": "松山區",
@@ -2161,55 +2083,16 @@
     },
     {
       "district": "松山區",
-      "title": "民生東路五段｜24H管理員｜民生社區｜垃圾代收｜可寵可租補",
-      "kind": "獨立套房",
-      "price": "19,500 元",
-      "price_contain": "水費",
-      "size_floor": "7坪 2F/9F",
-      "address": "松山區-民生東路五段138巷",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 50 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-15/3359035.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22585182"
-    },
-    {
-      "district": "松山區",
-      "title": "民生社區｜可寵可租補🔥電梯套房｜垃圾代收｜管理員代收包裹",
+      "title": "萊恩/🏡可租補/電梯大樓/採光/民生社區/可寵",
       "kind": "獨立套房",
       "price": "19,500 元",
       "price_contain": "水費/網路/第四臺",
-      "size_floor": "10坪 2F/12F",
+      "size_floor": "9坪 2F/12F",
       "address": "松山區-民生東路五段138巷",
       "refresh_time": "4小時內更新",
-      "yesterday_views": "暫無資料",
-      "cover_img": "https://img1.591.com.tw/house/2026/04/22/177678914161157903.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22601872"
-    },
-    {
-      "district": "松山區",
-      "title": "民生社區｜可寵可租補🔥電梯套房｜垃圾代收｜管理員代收包裹",
-      "kind": "獨立套房",
-      "price": "19,500 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "10坪 2F/12F",
-      "address": "松山區-民生東路五段138巷",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 77 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/04/22/177678914161157903.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22563791"
-    },
-    {
-      "district": "松山區",
-      "title": "信義電梯陽台套房｜台電計費・獨洗曬・代收垃圾｜近市府站＆松菸",
-      "kind": "分租套房",
-      "price": "19,500 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "3.5坪 3F/11F",
-      "address": "松山區-基隆路一段",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 6 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/11/179697027984269502.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22487625"
+      "yesterday_views": "昨日 27 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/05/05/177791064294486903.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22523696"
     },
     {
       "district": "松山區",
@@ -2219,10 +2102,36 @@
       "price_contain": "水費/網路",
       "size_floor": "3.5坪 3F/11F",
       "address": "松山區-基隆路一段",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 6 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/video/cover/2026-12-05/3345878.png!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-05/3345878.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22436953"
+    },
+    {
+      "district": "松山區",
+      "title": "信義電梯陽台套房｜台電計費・獨洗曬・代收垃圾｜近市府站＆松菸",
+      "kind": "分租套房",
+      "price": "19,500 元",
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "3.5坪 3F/11F",
+      "address": "松山區-基隆路一段",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 6 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/11/179697027984269502.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22487625"
+    },
+    {
+      "district": "松山區",
+      "title": "🐱東區優質大套房｜可租補・可寵・近忠孝敦化站🚇",
+      "kind": "分租套房",
+      "price": "19,900 元",
+      "price_contain": "管理費/水費/網路等",
+      "size_floor": "8坪 4F/4F",
+      "address": "松山區-敦化南路一段100巷5弄",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "暫無資料",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/31/179869153836213205.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/21263496"
     },
     {
       "district": "松山區",
@@ -2232,9 +2141,9 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "7坪 3F/7F",
       "address": "松山區-八德路三段158巷20弄",
-      "refresh_time": "7小時內更新",
+      "refresh_time": "4小時內更新",
       "yesterday_views": "昨日 31 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/21/179782948870046205.png!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/21/179782948870046205.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22551168"
     },
     {
@@ -2245,23 +2154,10 @@
       "price_contain": "網路/第四臺/清潔費",
       "size_floor": "12坪 1F/5F",
       "address": "松山區-南京東路五段291巷19弄",
-      "refresh_time": "19小時內更新",
+      "refresh_time": "昨日更新",
       "yesterday_views": "昨日 12 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2022/03/26/164828631952366113.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22583612"
-    },
-    {
-      "district": "中正區",
-      "title": "捷運古亭/小資首選/變頻冷氣/台電計價———————————",
-      "kind": "獨立套房",
-      "price": "10,499 元",
-      "price_contain": "水費/網路",
-      "size_floor": "6坪 4F/4F",
-      "address": "中正區-重慶南路三段83巷",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 61 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/30/179861737612792101.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22599329"
     },
     {
       "district": "中正區",
@@ -2271,7 +2167,7 @@
       "price_contain": "水費/網路",
       "size_floor": "7坪 4F/4F",
       "address": "中正區-重慶南路三段83巷",
-      "refresh_time": "8小時內更新",
+      "refresh_time": "2小時內更新",
       "yesterday_views": "昨日 70 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/06/02/178038160961507409.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22584416"
@@ -2284,9 +2180,9 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "3坪 2F/4F",
       "address": "中正區-臨沂街75巷2弄",
-      "refresh_time": "16小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 17 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2020/01/18/157932189170940380.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2020/01/18/157932189170940380.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22565552"
     },
     {
@@ -2297,7 +2193,7 @@
       "price_contain": "網路",
       "size_floor": "4坪 2F/5F",
       "address": "中正區-廈門街95號",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 59 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/26/179827736995028000.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22541519"
@@ -2310,7 +2206,7 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "5坪 5F/5F",
       "address": "中正區-忠孝西路一段29巷1號",
-      "refresh_time": "2天前更新",
+      "refresh_time": "4小時內更新",
       "yesterday_views": "昨日 20 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/25/179817451137286904.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22511413"
@@ -2323,7 +2219,7 @@
       "price_contain": "無",
       "size_floor": "7坪 1F/5F",
       "address": "中正區-中華路二段300巷5弄20號",
-      "refresh_time": "16小時內更新",
+      "refresh_time": "5小時內更新",
       "yesterday_views": "昨日 19 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/11/15/179473990299965200.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22536892"
@@ -2336,7 +2232,7 @@
       "price_contain": "無",
       "size_floor": "8.3坪 4F/5F",
       "address": "中正區-中華路二段309巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 126 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2025/12/19/176613770214579309.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/20355915"
@@ -2349,7 +2245,7 @@
       "price_contain": "水費/網路/第四臺等",
       "size_floor": "6坪 3F/4F",
       "address": "中正區-汀州路三段",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "14小時內更新",
       "yesterday_views": "昨日 21 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2025/09/15/175790642426542907.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22545597"
@@ -2362,9 +2258,9 @@
       "price_contain": "管理費",
       "size_floor": "6坪 7F/7F",
       "address": "中正區-汀州路三段",
-      "refresh_time": "10小時內更新",
+      "refresh_time": "21小時內更新",
       "yesterday_views": "昨日 18 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/10/16/179210718380118405.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/10/16/179210718380118405.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22584084"
     },
     {
@@ -2375,10 +2271,23 @@
       "price_contain": "無",
       "size_floor": "2坪 2F/5F",
       "address": "中正區-臨沂街50號",
-      "refresh_time": "19小時內更新",
+      "refresh_time": "昨日更新",
       "yesterday_views": "昨日 40 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2024/01/03/170425075957587609.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22596548"
+    },
+    {
+      "district": "中正區",
+      "title": "捷運西門站6分【秒殺採光大套房】垃圾代收@大面窗磚牆",
+      "kind": "獨立套房",
+      "price": "12,999 元",
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "6坪 4F/4F",
+      "address": "中正區-開封街一段",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 41 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/06/30/178280964083871400.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22524866"
     },
     {
       "district": "中正區",
@@ -2388,23 +2297,10 @@
       "price_contain": "水費/網路",
       "size_floor": "6.5坪 4F/5F",
       "address": "中正區-汀州路三段146號",
-      "refresh_time": "29分鐘內更新",
+      "refresh_time": "2小時內更新",
       "yesterday_views": "昨日 106 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/30/179860951972992404.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22548068"
-    },
-    {
-      "district": "中正區",
-      "title": "✨近台電大樓站｜中正共生雅房可租補｜電梯大樓🏠",
-      "kind": "分租套房",
-      "price": "13,800 元",
-      "price_contain": "無",
-      "size_floor": "2.8坪 2F/6F",
-      "address": "中正區-晉江街",
-      "refresh_time": "12小時內更新",
-      "yesterday_views": "昨日 18 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/30/179861796350623307.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22599418"
     },
     {
       "district": "中正區",
@@ -2414,10 +2310,23 @@
       "price_contain": "無",
       "size_floor": "2.8坪 2F/6F",
       "address": "中正區-晉江街",
-      "refresh_time": "12小時內更新",
+      "refresh_time": "5小時內更新",
       "yesterday_views": "昨日 41 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/09/24/179023466493164403.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/09/24/179023466493164403.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22594110"
+    },
+    {
+      "district": "中正區",
+      "title": "✨近台電大樓站｜中正共生雅房可租補｜電梯大樓🏠",
+      "kind": "分租套房",
+      "price": "13,800 元",
+      "price_contain": "無",
+      "size_floor": "2.8坪 2F/6F",
+      "address": "中正區-晉江街",
+      "refresh_time": "9小時內更新",
+      "yesterday_views": "昨日 18 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/30/179861796350623307.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22599418"
     },
     {
       "district": "中正區",
@@ -2427,9 +2336,9 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "5坪 2F/4F",
       "address": "中正區-金門街",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 42 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2024/12/22/173483327292536609.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2024/12/22/173483327292536609.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22575099"
     },
     {
@@ -2440,49 +2349,10 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "8坪 4F/4F",
       "address": "中正區-濟南路二段",
-      "refresh_time": "7小時內更新",
+      "refresh_time": "18小時內更新",
       "yesterday_views": "昨日 10 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2022/11/30/166977452466764900.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22519294"
-    },
-    {
-      "district": "中正區",
-      "title": "捷運善導寺/採光極佳/生活機能佳",
-      "kind": "獨立套房",
-      "price": "14,499 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "6坪 5F/5F",
-      "address": "中正區-忠孝東路一段",
-      "refresh_time": "3小時內更新",
-      "yesterday_views": "昨日 31 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/24/179810415438294500.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22570340"
-    },
-    {
-      "district": "中正區",
-      "title": "🌺全新首租/北車站/北門站/可貓/租補/流理台/獨洗402",
-      "kind": "獨立套房",
-      "price": "14,500 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "6坪 4F/5F",
-      "address": "中正區-博愛路1巷",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 34 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-28/3373233.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22577977"
-    },
-    {
-      "district": "中正區",
-      "title": "近中正橋！捷運古亭站！傢俱齊全",
-      "kind": "獨立套房",
-      "price": "14,500 元",
-      "price_contain": "無",
-      "size_floor": "11坪 4F/4F",
-      "address": "中正區-廈門街34巷",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 54 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/11/03/179370081677195505.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22492998"
     },
     {
       "district": "中正區",
@@ -2492,9 +2362,9 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "6坪 3F/5F",
       "address": "中正區-博愛路1巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 12 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/24/179809845179492104.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/24/179809845179492104.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22569530"
     },
     {
@@ -2505,7 +2375,7 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "6坪 3F/5F",
       "address": "中正區-博愛路1巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 18 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/12/24/179809845179492104.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22569561"
@@ -2518,7 +2388,7 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "6坪 4F/5F",
       "address": "中正區-博愛路1巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "2小時內更新",
       "yesterday_views": "昨日 23 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/25/179812903620898603.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22571997"
@@ -2531,7 +2401,7 @@
       "price_contain": "網路/第四臺",
       "size_floor": "12坪 5F/5F",
       "address": "中正區-齊東街",
-      "refresh_time": "19小時內更新",
+      "refresh_time": "昨日更新",
       "yesterday_views": "昨日 41 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/25/179819487766389101.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22574928"
@@ -2544,23 +2414,10 @@
       "price_contain": "無",
       "size_floor": "3.9坪 4F/6F",
       "address": "中正區-羅斯福路四段52巷",
-      "refresh_time": "12小時內更新",
+      "refresh_time": "9小時內更新",
       "yesterday_views": "昨日 22 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/30/179862015700058906.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22599673"
-    },
-    {
-      "district": "中正區",
-      "title": "台電大樓站走一分鐘台電獨洗",
-      "kind": "分租套房",
-      "price": "14,800 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "8.5坪 1F/4F",
-      "address": "中正區-羅斯福路128巷36弄",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 20 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/09/179678317698663002.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22446191"
     },
     {
       "district": "中正區",
@@ -2570,10 +2427,23 @@
       "price_contain": "無",
       "size_floor": "9坪 4F/5F",
       "address": "中正區-同安街",
-      "refresh_time": "3小時內更新",
+      "refresh_time": "2小時內更新",
       "yesterday_views": "昨日 182 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/12/23/179797524118911309.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22566644"
+    },
+    {
+      "district": "中正區",
+      "title": "免佣）捷運善導寺1分【超值租案】採光優★獨立衛浴★大空間",
+      "kind": "獨立套房",
+      "price": "15,000 元",
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "7坪 5F/5F",
+      "address": "中正區-忠孝東路一段",
+      "refresh_time": "2小時內更新",
+      "yesterday_views": "昨日 36 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/16/179739732501121403.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22525795"
     },
     {
       "district": "中正區",
@@ -2583,7 +2453,7 @@
       "price_contain": "管理費",
       "size_floor": "6坪 4F/7F",
       "address": "中正區-杭州南路二段96號",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "60分鐘內更新",
       "yesterday_views": "昨日 38 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/09/17/178961894775973907.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22461950"
@@ -2596,9 +2466,9 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "7坪 2F/4F",
       "address": "中正區-汀州路三段",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 39 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/29/179847419597130306.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/29/179847419597130306.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22589863"
     },
     {
@@ -2609,9 +2479,9 @@
       "price_contain": "無",
       "size_floor": "8坪 2F/5F",
       "address": "中正區-臨沂街",
-      "refresh_time": "19小時內更新",
+      "refresh_time": "昨日更新",
       "yesterday_views": "昨日 26 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2024/01/05/170442259179653309.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2024/01/05/170442259179653309.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22596591"
     },
     {
@@ -2622,7 +2492,7 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "7坪 2F/5F",
       "address": "中正區-博愛路1巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 179 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/12/24/179810815131126902.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22570719"
@@ -2635,10 +2505,23 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "6.5坪 4F/5F",
       "address": "中正區-博愛路1巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 16 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-28/3373157.png!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/video/cover/2026-12-28/3373157.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22583317"
+    },
+    {
+      "district": "中正區",
+      "title": "捷運善導寺3分【優質租案】魔術空間★精緻裝潢★低樓層",
+      "kind": "獨立套房",
+      "price": "15,799 元",
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "8坪 B1/5F",
+      "address": "中正區-青島東路",
+      "refresh_time": "2小時內更新",
+      "yesterday_views": "昨日 27 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/30/179860598871223805.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22597782"
     },
     {
       "district": "中正區",
@@ -2648,23 +2531,49 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "8坪 B1/5F",
       "address": "中正區-青島東路",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 49 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-22/3367002.png!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/video/cover/2026-12-22/3367002.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22578921"
     },
     {
       "district": "中正區",
-      "title": "善導寺站/東門站/變頻冷氣/電梯大樓/頂加/獨立陽台",
+      "title": "捷運公館站/採光明亮/全套傢俱",
+      "kind": "獨立套房",
+      "price": "15,996 元",
+      "price_contain": "水費",
+      "size_floor": "5坪 4F/5F",
+      "address": "中正區-羅斯福路四段136巷6弄",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 23 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/17/179749617690709208.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22533464"
+    },
+    {
+      "district": "中正區",
+      "title": "捷運公館4分【秒殺租案】採光優★獨立衛浴★近台大",
+      "kind": "獨立套房",
+      "price": "15,999 元",
+      "price_contain": "水費/網路",
+      "size_floor": "6坪 4F/5F",
+      "address": "中正區-羅斯福路四段",
+      "refresh_time": "2小時內更新",
+      "yesterday_views": "昨日 9 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/14/179726269252264209.png!510x400.jpg",
+      "url": "https://rent.591.com.tw/22513676"
+    },
+    {
+      "district": "中正區",
+      "title": "秒殺‼️東門捷運美套房衛浴開窗限女性變頻冷暖空調飲水機大陽台",
       "kind": "獨立套房",
       "price": "16,000 元",
-      "price_contain": "管理費/水費",
-      "size_floor": "6坪 頂樓加蓋/5F",
-      "address": "中正區-仁愛路二段9巷",
-      "refresh_time": "24分鐘內更新",
-      "yesterday_views": "昨日 23 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/21/179783710059475009.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22552269"
+      "price_contain": "網路/第四臺/清潔費",
+      "size_floor": "8.1坪 4F/4F",
+      "address": "中正區-金山南路一段110巷",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 21 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2025/11/26/176408718919426608.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22559724"
     },
     {
       "district": "中正區",
@@ -2674,7 +2583,7 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "8坪 3F/5F",
       "address": "中正區-博愛路1巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 15 人瀏覽",
       "cover_img": "https://img1.591.com.tw/video/cover/2026-12-28/3373206.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22569811"
@@ -2687,23 +2596,23 @@
       "price_contain": "無",
       "size_floor": "10坪 頂樓加蓋/4F",
       "address": "中正區-林森南路",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 49 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/27/179833577367527708.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/27/179833577367527708.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22580015"
     },
     {
       "district": "中正區",
-      "title": "秒殺‼️東門捷運美套房衛浴開窗限女性變頻冷暖空調飲水機大陽台",
-      "kind": "獨立套房",
+      "title": "古亭捷運站旁華廈分租",
+      "kind": "分租套房",
       "price": "16,000 元",
-      "price_contain": "網路/第四臺/清潔費",
-      "size_floor": "8.1坪 4F/4F",
-      "address": "中正區-金山南路一段110巷",
-      "refresh_time": "6小時內更新",
-      "yesterday_views": "昨日 21 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2025/11/26/176408718919426608.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22559724"
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "8坪 B1/7F",
+      "address": "中正區-汀州路255巷5弄",
+      "refresh_time": "5小時內更新",
+      "yesterday_views": "昨日 30 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/03/27/177457625389110401.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22591119"
     },
     {
       "district": "中正區",
@@ -2713,7 +2622,7 @@
       "price_contain": "管理費/水費/網路",
       "size_floor": "8.5坪 6F/10F",
       "address": "中正區-水源路",
-      "refresh_time": "11小時內更新",
+      "refresh_time": "6小時內更新",
       "yesterday_views": "昨日 19 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2021/06/01/162251986216235802.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22444061"
@@ -2726,23 +2635,10 @@
       "price_contain": "水費/網路",
       "size_floor": "6坪 頂樓加蓋/5F",
       "address": "中正區-仁愛路二段9巷",
-      "refresh_time": "13小時內更新",
+      "refresh_time": "24小時內更新",
       "yesterday_views": "昨日 4 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/08/179671815677991706.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/08/179671815677991706.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22481484"
-    },
-    {
-      "district": "中正區",
-      "title": "古亭捷運站旁華廈分租",
-      "kind": "分租套房",
-      "price": "16,000 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "8坪 B1/7F",
-      "address": "中正區-汀州路255巷5弄",
-      "refresh_time": "18小時內更新",
-      "yesterday_views": "昨日 30 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/03/27/177457625389110401.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22591119"
     },
     {
       "district": "中正區",
@@ -2754,7 +2650,7 @@
       "address": "中正區-羅斯福路四段136巷1弄",
       "refresh_time": "2天前更新",
       "yesterday_views": "昨日 12 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/03/179624451190102506.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/03/179624451190102506.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22448000"
     },
     {
@@ -2765,36 +2661,23 @@
       "price_contain": "無",
       "size_floor": "8.5坪 4F/12F",
       "address": "中正區-重慶南路三段",
-      "refresh_time": "3天前更新",
+      "refresh_time": "4天前更新",
       "yesterday_views": "昨日 195 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/28/179842875248074303.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/28/179842875248074303.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22584654"
     },
     {
       "district": "中正區",
-      "title": "🍎全新首租‼️北車、西門站/獨洗/可貓/陽台/租補501",
+      "title": "🌖🔥北車/全新首租/獨洗/陽台/可貓/租補501",
       "kind": "獨立套房",
       "price": "16,500 元",
       "price_contain": "水費/網路/第四臺",
       "size_floor": "6坪 5F/5F",
       "address": "中正區-博愛路1巷",
-      "refresh_time": "29分鐘內更新",
-      "yesterday_views": "昨日 17 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/video/cover/2026-12-28/3373216.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22573926"
-    },
-    {
-      "district": "中正區",
-      "title": "🔥1中正紀念堂站/1房1廳/獨洗/可寵/租補402",
-      "kind": "獨立套房",
-      "price": "16,500 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "10坪 4F/4F",
-      "address": "中正區-寧波西街181巷",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 66 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/video/cover/2026-05-11/3078378.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22578002"
+      "refresh_time": "40分鐘內更新",
+      "yesterday_views": "暫無資料",
+      "cover_img": "https://img1.591.com.tw/video/cover/2026-12-31/3376798.png!510x400.jpg",
+      "url": "https://rent.591.com.tw/22604189"
     },
     {
       "district": "中正區",
@@ -2804,7 +2687,7 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "6坪 5F/5F",
       "address": "中正區-博愛路1巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 25 人瀏覽",
       "cover_img": "https://img1.591.com.tw/video/cover/2026-12-28/3373219.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22569347"
@@ -2817,49 +2700,75 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "7坪 5F/5F",
       "address": "中正區-博愛路1巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "2小時內更新",
       "yesterday_views": "昨日 20 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/25/179812943408055602.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/25/179812943408055602.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22571946"
     },
     {
       "district": "中正區",
-      "title": "【首月半價】🉑短租⭐西門站、台大醫院站走路約五分鐘",
+      "title": "鉑斯💖忠孝新生✨北科大✨學生上班族套房👍",
       "kind": "分租套房",
       "price": "17,000 元",
-      "price_contain": "無",
-      "size_floor": "4坪 6F/6F",
-      "address": "中正區-衡陽路",
-      "refresh_time": "2天前更新",
-      "yesterday_views": "昨日 13 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/12/28/179844110077456505.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22586605"
+      "price_contain": "管理費/水費/網路等",
+      "size_floor": "7坪 5F/7F",
+      "address": "中正區-濟南路二段",
+      "refresh_time": "6小時內更新",
+      "yesterday_views": "昨日 7 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/11/18/179496532946552108.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22570534"
     },
     {
       "district": "中正區",
-      "title": "🪻北車、西門站/全新首租/1房1廳/獨洗/可貓/租補301",
+      "title": "🍎🌈北車/全新首租/1房1廳/大空間/獨洗/可貓/租補2",
       "kind": "獨立套房",
-      "price": "18,500 元",
-      "price_contain": "水費",
-      "size_floor": "10坪 3F/4F",
+      "price": "17,500 元",
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "12坪 5F/5F",
       "address": "中正區-博愛路1巷",
-      "refresh_time": "54分鐘內更新",
-      "yesterday_views": "昨日 14 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/video/cover/2026-12-28/3373224.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22572700"
+      "refresh_time": "55分鐘內更新",
+      "yesterday_views": "暫無資料",
+      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-31/3376779.png!510x400.jpg",
+      "url": "https://rent.591.com.tw/22604045"
     },
     {
       "district": "中正區",
-      "title": "🖼️全新首租/台北、西門站/1房1廳/可貓/租補203",
+      "title": "🔥北車/全新首租/1房1廳/獨洗/流理台/可貓/租補503",
+      "kind": "獨立套房",
+      "price": "17,500 元",
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "12坪 5F/5F",
+      "address": "中正區-博愛路1巷",
+      "refresh_time": "2小時內更新",
+      "yesterday_views": "暫無資料",
+      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-31/3376710.png!510x400.jpg",
+      "url": "https://rent.591.com.tw/22603616"
+    },
+    {
+      "district": "中正區",
+      "title": "中正紀念堂、一房一廳、獨洗、可租補、可寵",
+      "kind": "獨立套房",
+      "price": "17,500 元",
+      "price_contain": "水費/網路/第四臺",
+      "size_floor": "10坪 4F/4F",
+      "address": "中正區-寧波西街181巷",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 24 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/17/179749856615783300.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22533741"
+    },
+    {
+      "district": "中正區",
+      "title": "🌖北車、西門站/全新首租/1房1廳/獨洗/可貓203",
       "kind": "獨立套房",
       "price": "18,500 元",
       "price_contain": "水費/網路/第四臺",
-      "size_floor": "12坪 2F/5F",
+      "size_floor": "12坪 2F/4F",
       "address": "中正區-博愛路1巷",
-      "refresh_time": "54分鐘內更新",
-      "yesterday_views": "昨日 51 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/video/cover/2026-12-29/3375162.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22595655"
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 21 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/video/cover/2026-12-28/3373164.png!510x400.jpg",
+      "url": "https://rent.591.com.tw/22583314"
     },
     {
       "district": "中正區",
@@ -2869,9 +2778,9 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "10坪 3F/5F",
       "address": "中正區-博愛路1巷",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "5小時內更新",
       "yesterday_views": "昨日 10 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/video/cover/2026-12-28/3373670.png!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/video/cover/2026-12-28/3373670.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22588029"
     },
     {
@@ -2882,23 +2791,10 @@
       "price_contain": "水費/網路/第四臺",
       "size_floor": "8坪 2F/5F",
       "address": "中正區-博愛路1巷",
-      "refresh_time": "2小時內更新",
+      "refresh_time": "6小時內更新",
       "yesterday_views": "昨日 7 人瀏覽",
       "cover_img": "https://img2.591.com.tw/video/cover/2026-12-28/3373145.png!510x400.jpg",
       "url": "https://rent.591.com.tw/22570406"
-    },
-    {
-      "district": "中正區",
-      "title": "🌖北車、西門站/全新首租/1房1廳/獨洗/可貓203",
-      "kind": "獨立套房",
-      "price": "18,500 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "12坪 2F/4F",
-      "address": "中正區-博愛路1巷",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 21 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/video/cover/2026-12-28/3373164.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22583314"
     },
     {
       "district": "中正區",
@@ -2908,7 +2804,7 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "8坪 2F/4F",
       "address": "中正區-臨沂街57巷",
-      "refresh_time": "2天前更新",
+      "refresh_time": "7小時內更新",
       "yesterday_views": "昨日 6 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/08/28/178791070080528601.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22566655"
@@ -2921,23 +2817,23 @@
       "price_contain": "無",
       "size_floor": "4.4坪 2F/6F",
       "address": "中正區-晉江街",
-      "refresh_time": "17小時內更新",
+      "refresh_time": "5小時內更新",
       "yesterday_views": "昨日 52 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/09/24/179023466493164403.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/09/24/179023466493164403.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22562566"
     },
     {
       "district": "中正區",
-      "title": "🍵北車、台大醫院💛新裝修1房1廳💛陽台💛獨洗💛可貓",
+      "title": "獨門獨院套房出租近古亭捷運站",
       "kind": "獨立套房",
       "price": "19,000 元",
-      "price_contain": "水費/網路/第四臺",
-      "size_floor": "10坪 5F/8F",
-      "address": "中正區-南陽街",
-      "refresh_time": "4小時內更新",
-      "yesterday_views": "昨日 55 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/video/cover/2025-12-22/2826807.png!510x400.jpg",
-      "url": "https://rent.591.com.tw/22577959"
+      "price_contain": "水費/第四臺",
+      "size_floor": "14坪 1F/1F",
+      "address": "中正區-廈門街14號",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "昨日 37 人瀏覽",
+      "cover_img": "https://img1.591.com.tw/house/2026/03/28/177470573718302509.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22565833"
     },
     {
       "district": "中正區",
@@ -2947,9 +2843,9 @@
       "price_contain": "無",
       "size_floor": "13坪 11F/15F",
       "address": "中正區-忠孝西路一段",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 121 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/11/04/179376033591661609.jpg!510x400.jpg",
+      "cover_img": "https://img2.591.com.tw/house/2026/11/04/179376033591661609.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22596534"
     },
     {
@@ -2960,23 +2856,10 @@
       "price_contain": "無",
       "size_floor": "9.3坪 3F/7F",
       "address": "中正區-仁愛路二段9巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 44 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/12/07/179661256006547806.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22584901"
-    },
-    {
-      "district": "中正區",
-      "title": "🍀住商治緯🍀龍山寺站/可租補/代收垃圾/陽台、窗台可曬衣",
-      "kind": "分租套房",
-      "price": "19,000 元",
-      "price_contain": "無",
-      "size_floor": "8坪 11F/12F",
-      "address": "中正區-西藏路",
-      "refresh_time": "17小時內更新",
-      "yesterday_views": "昨日 4 人瀏覽",
-      "cover_img": "https://img1.591.com.tw/house/2026/11/23/179540712940028603.jpg!510x400.jpg",
-      "url": "https://rent.591.com.tw/22556554"
     },
     {
       "district": "中正區",
@@ -2986,10 +2869,23 @@
       "price_contain": "無",
       "size_floor": "10坪 11F/12F",
       "address": "中正區-西藏路",
-      "refresh_time": "昨日更新",
+      "refresh_time": "36分鐘內更新",
       "yesterday_views": "昨日 5 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/08/179672182149874506.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/08/179672182149874506.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22482063"
+    },
+    {
+      "district": "中正區",
+      "title": "🍀住商治緯🍀龍山寺站/可租補/代收垃圾/陽台、窗台可曬衣",
+      "kind": "分租套房",
+      "price": "19,000 元",
+      "price_contain": "無",
+      "size_floor": "8坪 11F/12F",
+      "address": "中正區-西藏路",
+      "refresh_time": "53分鐘內更新",
+      "yesterday_views": "昨日 4 人瀏覽",
+      "cover_img": "https://img2.591.com.tw/house/2026/11/23/179540712940028603.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22556554"
     },
     {
       "district": "中正區",
@@ -2999,10 +2895,23 @@
       "price_contain": "無",
       "size_floor": "12坪 2F/4F",
       "address": "中正區-南昌路二段",
-      "refresh_time": "14小時內更新",
+      "refresh_time": "2小時內更新",
       "yesterday_views": "昨日 27 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2026/04/04/177529721281785305.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/20989457"
+    },
+    {
+      "district": "中正區",
+      "title": "【中正區西藏路】11樓高層景觀！陽光奶茶電梯大套房｜近植物園",
+      "kind": "分租套房",
+      "price": "19,800 元",
+      "price_contain": "無",
+      "size_floor": "8坪 11F/12F",
+      "address": "中正區-西藏路",
+      "refresh_time": "3小時內更新",
+      "yesterday_views": "暫無資料",
+      "cover_img": "https://img2.591.com.tw/house/2026/12/27/179833576936773605.jpg!510x400.jpg",
+      "url": "https://rent.591.com.tw/22603649"
     },
     {
       "district": "中正區",
@@ -3012,9 +2921,9 @@
       "price_contain": "無",
       "size_floor": "8坪 11F/12F",
       "address": "中正區-西藏路",
-      "refresh_time": "9小時內更新",
+      "refresh_time": "6小時內更新",
       "yesterday_views": "昨日 6 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/28/179842385727745604.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/28/179842385727745604.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22584206"
     },
     {
@@ -3025,9 +2934,9 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "8坪 14F/14F",
       "address": "中正區-中華路一段",
-      "refresh_time": "17小時內更新",
+      "refresh_time": "5小時內更新",
       "yesterday_views": "暫無資料",
-      "cover_img": "https://img2.591.com.tw/house/2026/12/10/179691009250650601.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2026/12/10/179691009250650601.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22495700"
     },
     {
@@ -3038,7 +2947,7 @@
       "price_contain": "水費/電費/網路等",
       "size_floor": "8坪 7F/9F",
       "address": "中正區-懷寧街",
-      "refresh_time": "2天前更新",
+      "refresh_time": "3天前更新",
       "yesterday_views": "昨日 171 人瀏覽",
       "cover_img": "https://img2.591.com.tw/house/2026/12/07/179662830910214607.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22590913"
@@ -3051,7 +2960,7 @@
       "price_contain": "無",
       "size_floor": "18坪 4F/4F",
       "address": "中正區-汀州路一段92巷",
-      "refresh_time": "49分鐘內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 179 人瀏覽",
       "cover_img": "https://img1.591.com.tw/house/2025/10/28/176163496426299008.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22582302"
@@ -3064,9 +2973,9 @@
       "price_contain": "管理費/水費/網路等",
       "size_floor": "8坪 2F/4F",
       "address": "中正區-忠孝東路二段39巷",
-      "refresh_time": "4小時內更新",
+      "refresh_time": "3小時內更新",
       "yesterday_views": "昨日 7 人瀏覽",
-      "cover_img": "https://img2.591.com.tw/house/2022/02/21/164545212239445126.jpg!510x400.jpg",
+      "cover_img": "https://img1.591.com.tw/house/2022/02/21/164545212239445126.jpg!510x400.jpg",
       "url": "https://rent.591.com.tw/22464446"
     }
   ],
